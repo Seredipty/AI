@@ -1,0 +1,7468 @@
+{
+  "lex_flat": {
+    "th": 0,
+    "alpha": 0,
+    "raw": {
+      "n": 26,
+      "correct": 13,
+      "answered": 11,
+      "errors": 0,
+      "hit3": 11,
+      "visits": 0.0
+    },
+    "masked": {
+      "n": 26,
+      "correct": 5,
+      "answered": 3,
+      "errors": 0,
+      "hit3": 3,
+      "visits": 0.0
+    },
+    "traces": [
+      {
+        "id": "rag_3",
+        "text": "RAG hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [],
+        "trace": [],
+        "score": 0.20412414523193154,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.20412414523193154
+          ],
+          [
+            "rag_noise",
+            0.1386750490563073
+          ],
+          [
+            "astar",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini RAG hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [],
+        "trace": [],
+        "score": 0.23570226039551587,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.23570226039551587
+          ],
+          [
+            "rag_noise",
+            0.16012815380508713
+          ],
+          [
+            "astar",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika BFS?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.17407765595569785,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.17407765595569785
+          ],
+          [
+            "bfs_noise",
+            0.16012815380508713
+          ],
+          [
+            "astar",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.3333333333333333,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.3333333333333333
+          ],
+          [
+            "astar_noise",
+            0.1386750490563073
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.19245008972987526,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.19245008972987526
+          ],
+          [
+            "astar_noise",
+            0.16012815380508713
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa MCTS?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [],
+        "trace": [],
+        "score": 0.15811388300841897,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.15811388300841897
+          ],
+          [
+            "mcts_noise",
+            0.1386750490563073
+          ],
+          [
+            "astar",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje Monte Carlo?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [],
+        "trace": [],
+        "score": 0.31622776601683794,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.31622776601683794
+          ],
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa CNN?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.1414213562373095,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.1414213562373095
+          ],
+          [
+            "cnn_noise",
+            0.12403473458920847
+          ],
+          [
+            "astar",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje MAML?",
+        "gold": "maml",
+        "citation": "maml",
+        "path": [],
+        "trace": [],
+        "score": 0.3380617018914066,
+        "answer": "MAML learns an initialization that can adapt using a few gradient steps.",
+        "top": [
+          [
+            "maml",
+            0.3380617018914066
+          ],
+          [
+            "maml_noise",
+            0.12403473458920847
+          ],
+          [
+            "astar",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya MAML vina faida gani?",
+        "gold": "maml",
+        "citation": "maml",
+        "path": [],
+        "trace": [],
+        "score": 0.1543033499620919,
+        "answer": "MAML learns an initialization that can adapt using a few gradient steps.",
+        "top": [
+          [
+            "maml",
+            0.1543033499620919
+          ],
+          [
+            "maml_noise",
+            0.11322770341445956
+          ],
+          [
+            "astar",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [],
+        "trace": [],
+        "score": 0.12909944487358055,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.12909944487358055
+          ],
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ],
+    "masked_traces": [
+      {
+        "id": "rag_3",
+        "text": "hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini  hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika ?",
+        "gold": "bfs",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje ?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.19245008972987526,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.19245008972987526
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika ?",
+        "gold": "astar",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa ?",
+        "gold": "mcts",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje ?",
+        "gold": "mcts",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa ?",
+        "gold": "cnn",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje ?",
+        "gold": "maml",
+        "citation": "maml",
+        "path": [],
+        "trace": [],
+        "score": 0.1889822365046136,
+        "answer": "MAML learns an initialization that can adapt using a few gradient steps.",
+        "top": [
+          [
+            "maml",
+            0.1889822365046136
+          ],
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya  vina faida gani?",
+        "gold": "maml",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [],
+        "trace": [],
+        "score": 0.12909944487358055,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.12909944487358055
+          ],
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "dense_flat": {
+    "th": 0.4,
+    "alpha": 0,
+    "raw": {
+      "n": 26,
+      "correct": 23,
+      "answered": 22,
+      "errors": 1,
+      "hit3": 23,
+      "visits": 0.0
+    },
+    "masked": {
+      "n": 26,
+      "correct": 19,
+      "answered": 19,
+      "errors": 2,
+      "hit3": 20,
+      "visits": 0.0
+    },
+    "traces": [
+      {
+        "id": "rag_3",
+        "text": "RAG hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [],
+        "trace": [],
+        "score": 0.718568230709045,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.718568230709045
+          ],
+          [
+            "prototype",
+            0.14856774636147707
+          ],
+          [
+            "overfit",
+            0.13679325867087097
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini RAG hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [],
+        "trace": [],
+        "score": 0.828028629615993,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.828028629615993
+          ],
+          [
+            "overfit",
+            0.14749340326374188
+          ],
+          [
+            "astar",
+            0.022300857207958238
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [],
+        "trace": [],
+        "score": 0.6865143858557301,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.6865143858557301
+          ],
+          [
+            "contrastive",
+            0.14426729874597305
+          ],
+          [
+            "overfit",
+            0.1360148368919592
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [],
+        "trace": [],
+        "score": 0.7643584618422491,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.7643584618422491
+          ],
+          [
+            "calibration",
+            0.09794444305372994
+          ],
+          [
+            "mcts",
+            0.027957970549991964
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika BFS?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.727568616503215,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.727568616503215
+          ],
+          [
+            "prototype",
+            0.13013529482084324
+          ],
+          [
+            "maml",
+            0.10069948145841427
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.5674927062028331,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5674927062028331
+          ],
+          [
+            "mcts",
+            0.28323478566943616
+          ],
+          [
+            "contrastive",
+            0.13514909076589623
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.7570736666424944,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.7570736666424944
+          ],
+          [
+            "ga",
+            0.14514805528468988
+          ],
+          [
+            "rag",
+            0.07852875118014423
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.7417726235061172,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.7417726235061172
+          ],
+          [
+            "ga",
+            0.18402066934587633
+          ],
+          [
+            "bfs",
+            0.13251567752591142
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa MCTS?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [],
+        "trace": [],
+        "score": 0.5230045186573297,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.5230045186573297
+          ],
+          [
+            "kg",
+            0.2852538693029906
+          ],
+          [
+            "ga",
+            0.09632611060216494
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje Monte Carlo?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [],
+        "trace": [],
+        "score": 0.863995219441536,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.863995219441536
+          ],
+          [
+            "contrastive",
+            0.16355632772547773
+          ],
+          [
+            "ga",
+            0.08365085894790177
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.7457470777962271,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.7457470777962271
+          ],
+          [
+            "maml",
+            0.05057848114808875
+          ],
+          [
+            "astar",
+            0.03410559733091367
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.8639859232412355,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.8639859232412355
+          ],
+          [
+            "bfs",
+            0.15390657918238007
+          ],
+          [
+            "kg",
+            0.07071820422686735
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa CNN?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.7777136489095597,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.7777136489095597
+          ],
+          [
+            "prototype",
+            0.16676805398869782
+          ],
+          [
+            "overfit",
+            0.05285560428226794
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.4803019940521719,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.4803019940521719
+          ],
+          [
+            "ga",
+            0.30024194065639564
+          ],
+          [
+            "maml",
+            0.14496825833112748
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje MAML?",
+        "gold": "maml",
+        "citation": "maml",
+        "path": [],
+        "trace": [],
+        "score": 0.5513611421445197,
+        "answer": "MAML learns an initialization that can adapt using a few gradient steps.",
+        "top": [
+          [
+            "maml",
+            0.5513611421445197
+          ],
+          [
+            "ga",
+            0.46070450850552686
+          ],
+          [
+            "rag",
+            0.11840847625839218
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya MAML vina faida gani?",
+        "gold": "maml",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.6287806872489781,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.6287806872489781
+          ],
+          [
+            "maml",
+            0.2998479859234196
+          ],
+          [
+            "prototype",
+            0.09661654784557373
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [],
+        "trace": [],
+        "score": 0.4991869963984498,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.4991869963984498
+          ],
+          [
+            "contrastive",
+            0.471545374603498
+          ],
+          [
+            "calibration",
+            0.15753192921873002
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [],
+        "trace": [],
+        "score": 0.8304375884056036,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.8304375884056036
+          ],
+          [
+            "cnn",
+            0.13527456417322367
+          ],
+          [
+            "ga",
+            0.09755958171369546
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": "calibration",
+        "path": [],
+        "trace": [],
+        "score": 0.7903732603286711,
+        "answer": "Feature calibration adjusts feature statistics using reference means and variances.",
+        "top": [
+          [
+            "calibration",
+            0.7903732603286711
+          ],
+          [
+            "prototype",
+            0.1512524119208281
+          ],
+          [
+            "overfit",
+            0.11134535822979924
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.3485969390751712,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "prototype",
+            0.3485969390751712
+          ],
+          [
+            "calibration",
+            0.29382245135944673
+          ],
+          [
+            "rag",
+            0.14974006596690806
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [],
+        "trace": [],
+        "score": 0.681745188942681,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.681745188942681
+          ],
+          [
+            "cnn",
+            0.12312700416379098
+          ],
+          [
+            "astar",
+            0.05852711129444143
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [],
+        "trace": [],
+        "score": 0.6871849403229596,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.6871849403229596
+          ],
+          [
+            "overfit",
+            0.18113055304077955
+          ],
+          [
+            "prototype",
+            0.0675643774867794
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [],
+        "trace": [],
+        "score": 0.7453665465369365,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.7453665465369365
+          ],
+          [
+            "maml",
+            0.06406420681198759
+          ],
+          [
+            "rag",
+            0.04572824175329866
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ],
+    "masked_traces": [
+      {
+        "id": "rag_3",
+        "text": "hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini  hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [],
+        "trace": [],
+        "score": 0.6275286146599335,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.6275286146599335
+          ],
+          [
+            "overfit",
+            0.1004825819246201
+          ],
+          [
+            "astar",
+            0.07489771852577165
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [],
+        "trace": [],
+        "score": 0.6865143858557301,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.6865143858557301
+          ],
+          [
+            "contrastive",
+            0.14426729874597305
+          ],
+          [
+            "overfit",
+            0.1360148368919592
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [],
+        "trace": [],
+        "score": 0.7643584618422491,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.7643584618422491
+          ],
+          [
+            "calibration",
+            0.09794444305372994
+          ],
+          [
+            "mcts",
+            0.027957970549991964
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika ?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.5266058804873162,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5266058804873162
+          ],
+          [
+            "prototype",
+            0.15154975809657675
+          ],
+          [
+            "maml",
+            0.13232510313089008
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.5674927062028331,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5674927062028331
+          ],
+          [
+            "mcts",
+            0.28323478566943616
+          ],
+          [
+            "contrastive",
+            0.13514909076589623
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje ?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.45566874366672633,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.45566874366672633
+          ],
+          [
+            "ga",
+            0.19510282442105825
+          ],
+          [
+            "rag",
+            0.18165691356871125
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika ?",
+        "gold": "astar",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.27350762859844613,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "ga",
+            0.27350762859844613
+          ],
+          [
+            "bfs",
+            0.21609138742618417
+          ],
+          [
+            "astar",
+            0.1933443180594735
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa ?",
+        "gold": "mcts",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.27350762859844613,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "ga",
+            0.27350762859844613
+          ],
+          [
+            "bfs",
+            0.21609138742618417
+          ],
+          [
+            "astar",
+            0.1933443180594735
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje ?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [],
+        "trace": [],
+        "score": 0.5682569560124102,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.5682569560124102
+          ],
+          [
+            "contrastive",
+            0.23350072077604409
+          ],
+          [
+            "ga",
+            0.20072250409977724
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.7457470777962271,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.7457470777962271
+          ],
+          [
+            "maml",
+            0.05057848114808875
+          ],
+          [
+            "astar",
+            0.03410559733091367
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.8639859232412355,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.8639859232412355
+          ],
+          [
+            "bfs",
+            0.15390657918238007
+          ],
+          [
+            "kg",
+            0.07071820422686735
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa ?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.6236088984618826,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.6236088984618826
+          ],
+          [
+            "prototype",
+            0.335437922600915
+          ],
+          [
+            "overfit",
+            0.05874548760256902
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.4803019940521719,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.4803019940521719
+          ],
+          [
+            "ga",
+            0.30024194065639564
+          ],
+          [
+            "maml",
+            0.14496825833112748
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje ?",
+        "gold": "maml",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.5320973649736204,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.5320973649736204
+          ],
+          [
+            "maml",
+            0.21938349449222022
+          ],
+          [
+            "rag",
+            0.21897022147456438
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya  vina faida gani?",
+        "gold": "maml",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.737347482174798,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.737347482174798
+          ],
+          [
+            "prototype",
+            0.20022478856123893
+          ],
+          [
+            "contrastive",
+            0.042957087089789285
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [],
+        "trace": [],
+        "score": 0.4991869963984498,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.4991869963984498
+          ],
+          [
+            "contrastive",
+            0.471545374603498
+          ],
+          [
+            "calibration",
+            0.15753192921873002
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [],
+        "trace": [],
+        "score": 0.8304375884056036,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.8304375884056036
+          ],
+          [
+            "cnn",
+            0.13527456417322367
+          ],
+          [
+            "ga",
+            0.09755958171369546
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": "calibration",
+        "path": [],
+        "trace": [],
+        "score": 0.7903732603286711,
+        "answer": "Feature calibration adjusts feature statistics using reference means and variances.",
+        "top": [
+          [
+            "calibration",
+            0.7903732603286711
+          ],
+          [
+            "prototype",
+            0.1512524119208281
+          ],
+          [
+            "overfit",
+            0.11134535822979924
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.3485969390751712,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "prototype",
+            0.3485969390751712
+          ],
+          [
+            "calibration",
+            0.29382245135944673
+          ],
+          [
+            "rag",
+            0.14974006596690806
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [],
+        "trace": [],
+        "score": 0.681745188942681,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.681745188942681
+          ],
+          [
+            "cnn",
+            0.12312700416379098
+          ],
+          [
+            "astar",
+            0.05852711129444143
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [],
+        "trace": [],
+        "score": 0.6871849403229596,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.6871849403229596
+          ],
+          [
+            "overfit",
+            0.18113055304077955
+          ],
+          [
+            "prototype",
+            0.0675643774867794
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [],
+        "trace": [],
+        "score": 0.7453665465369365,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.7453665465369365
+          ],
+          [
+            "maml",
+            0.06406420681198759
+          ],
+          [
+            "rag",
+            0.04572824175329866
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "proto_flat": {
+    "th": 0.4,
+    "alpha": 0.5,
+    "raw": {
+      "n": 26,
+      "correct": 23,
+      "answered": 22,
+      "errors": 1,
+      "hit3": 23,
+      "visits": 0.0
+    },
+    "masked": {
+      "n": 26,
+      "correct": 19,
+      "answered": 19,
+      "errors": 2,
+      "hit3": 20,
+      "visits": 0.0
+    },
+    "traces": [
+      {
+        "id": "rag_3",
+        "text": "RAG hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [],
+        "trace": [],
+        "score": 0.730376430714364,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.730376430714364
+          ],
+          [
+            "prototype",
+            0.15515366773341258
+          ],
+          [
+            "overfit",
+            0.1489860440355176
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini RAG hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [],
+        "trace": [],
+        "score": 0.851103399509464,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.851103399509464
+          ],
+          [
+            "overfit",
+            0.16039880655030275
+          ],
+          [
+            "maml",
+            0.032103037260947855
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [],
+        "trace": [],
+        "score": 0.6988832695288638,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.6988832695288638
+          ],
+          [
+            "overfit",
+            0.17048114588267854
+          ],
+          [
+            "contrastive",
+            0.14625189719050238
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [],
+        "trace": [],
+        "score": 0.7895438939531255,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.7895438939531255
+          ],
+          [
+            "calibration",
+            0.1581410774732998
+          ],
+          [
+            "mcts",
+            0.04649702428835702
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika BFS?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.732634158127885,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.732634158127885
+          ],
+          [
+            "prototype",
+            0.13308894324620274
+          ],
+          [
+            "maml",
+            0.11528976446937449
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.5990638370641599,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5990638370641599
+          ],
+          [
+            "mcts",
+            0.3316910554757086
+          ],
+          [
+            "contrastive",
+            0.1629567197852606
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.763358897412441,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.763358897412441
+          ],
+          [
+            "ga",
+            0.14825615023282104
+          ],
+          [
+            "rag",
+            0.0727703321162822
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.7746718924213116,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.7746718924213116
+          ],
+          [
+            "ga",
+            0.22119786876032077
+          ],
+          [
+            "bfs",
+            0.16385091008670466
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa MCTS?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [],
+        "trace": [],
+        "score": 0.5471017314082394,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.5471017314082394
+          ],
+          [
+            "kg",
+            0.312471410098095
+          ],
+          [
+            "ga",
+            0.156148019617361
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje Monte Carlo?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [],
+        "trace": [],
+        "score": 0.8753434433114231,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.8753434433114231
+          ],
+          [
+            "contrastive",
+            0.18429879434392202
+          ],
+          [
+            "ga",
+            0.09636101699124
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.776951865794297,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.776951865794297
+          ],
+          [
+            "maml",
+            0.09926707565835594
+          ],
+          [
+            "astar",
+            0.042111007071247104
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.8891416220275291,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.8891416220275291
+          ],
+          [
+            "bfs",
+            0.16912845985035121
+          ],
+          [
+            "kg",
+            0.0911488430097933
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa CNN?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.8049706645861265,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.8049706645861265
+          ],
+          [
+            "prototype",
+            0.1927725681455005
+          ],
+          [
+            "overfit",
+            0.09418520762213438
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.49067524611233637,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.49067524611233637
+          ],
+          [
+            "ga",
+            0.3228124279609147
+          ],
+          [
+            "maml",
+            0.1484740890671309
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje MAML?",
+        "gold": "maml",
+        "citation": "maml",
+        "path": [],
+        "trace": [],
+        "score": 0.5654117872810049,
+        "answer": "MAML learns an initialization that can adapt using a few gradient steps.",
+        "top": [
+          [
+            "maml",
+            0.5654117872810049
+          ],
+          [
+            "ga",
+            0.488551858301759
+          ],
+          [
+            "rag",
+            0.1577361730638387
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya MAML vina faida gani?",
+        "gold": "maml",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.6514383922012097,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.6514383922012097
+          ],
+          [
+            "maml",
+            0.3276142026389088
+          ],
+          [
+            "prototype",
+            0.12047661720953168
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [],
+        "trace": [],
+        "score": 0.5074335985813445,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.5074335985813445
+          ],
+          [
+            "contrastive",
+            0.4677979692292073
+          ],
+          [
+            "calibration",
+            0.1960497830439559
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [],
+        "trace": [],
+        "score": 0.8336245051557346,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.8336245051557346
+          ],
+          [
+            "cnn",
+            0.15462546683050954
+          ],
+          [
+            "ga",
+            0.09051677542469959
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": "calibration",
+        "path": [],
+        "trace": [],
+        "score": 0.8288061513790327,
+        "answer": "Feature calibration adjusts feature statistics using reference means and variances.",
+        "top": [
+          [
+            "calibration",
+            0.8288061513790327
+          ],
+          [
+            "prototype",
+            0.1828820600908096
+          ],
+          [
+            "overfit",
+            0.13386686027546757
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.3568733064635269,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "prototype",
+            0.3568733064635269
+          ],
+          [
+            "calibration",
+            0.3176815931927574
+          ],
+          [
+            "rag",
+            0.13624448024036948
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [],
+        "trace": [],
+        "score": 0.7189849725386053,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.7189849725386053
+          ],
+          [
+            "cnn",
+            0.14842237147075235
+          ],
+          [
+            "astar",
+            0.08120928767371778
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [],
+        "trace": [],
+        "score": 0.6956303470592794,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.6956303470592794
+          ],
+          [
+            "overfit",
+            0.20271562841952576
+          ],
+          [
+            "calibration",
+            0.09079544236683128
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [],
+        "trace": [],
+        "score": 0.773264046771929,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.773264046771929
+          ],
+          [
+            "maml",
+            0.11030968389582313
+          ],
+          [
+            "rag",
+            0.09275775911379842
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ],
+    "masked_traces": [
+      {
+        "id": "rag_3",
+        "text": "hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini  hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [],
+        "trace": [],
+        "score": 0.6555660789742532,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.6555660789742532
+          ],
+          [
+            "overfit",
+            0.10898747809025991
+          ],
+          [
+            "astar",
+            0.07184006301145132
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [],
+        "trace": [],
+        "score": 0.6988832695288638,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.6988832695288638
+          ],
+          [
+            "overfit",
+            0.17048114588267854
+          ],
+          [
+            "contrastive",
+            0.14625189719050238
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [],
+        "trace": [],
+        "score": 0.7895438939531255,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.7895438939531255
+          ],
+          [
+            "calibration",
+            0.1581410774732998
+          ],
+          [
+            "mcts",
+            0.04649702428835702
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika ?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.5327699803515477,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5327699803515477
+          ],
+          [
+            "maml",
+            0.1568690959334725
+          ],
+          [
+            "prototype",
+            0.15341021214459155
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [],
+        "trace": [],
+        "score": 0.5990638370641599,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5990638370641599
+          ],
+          [
+            "mcts",
+            0.3316910554757086
+          ],
+          [
+            "contrastive",
+            0.1629567197852606
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje ?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [],
+        "trace": [],
+        "score": 0.45343347111602694,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.45343347111602694
+          ],
+          [
+            "ga",
+            0.20494720471538577
+          ],
+          [
+            "rag",
+            0.1824492603245166
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika ?",
+        "gold": "astar",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.34424255572336027,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "ga",
+            0.34424255572336027
+          ],
+          [
+            "bfs",
+            0.26301469457831006
+          ],
+          [
+            "astar",
+            0.2308706877868911
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa ?",
+        "gold": "mcts",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.34424255572336027,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "ga",
+            0.34424255572336027
+          ],
+          [
+            "bfs",
+            0.26301469457831006
+          ],
+          [
+            "astar",
+            0.2308706877868911
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje ?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [],
+        "trace": [],
+        "score": 0.5768152760178307,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.5768152760178307
+          ],
+          [
+            "contrastive",
+            0.24218590803501325
+          ],
+          [
+            "ga",
+            0.2114112647273016
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.776951865794297,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.776951865794297
+          ],
+          [
+            "maml",
+            0.09926707565835594
+          ],
+          [
+            "astar",
+            0.042111007071247104
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.8891416220275291,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.8891416220275291
+          ],
+          [
+            "bfs",
+            0.16912845985035121
+          ],
+          [
+            "kg",
+            0.0911488430097933
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa ?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.6379620291397927,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.6379620291397927
+          ],
+          [
+            "prototype",
+            0.3549268853364162
+          ],
+          [
+            "overfit",
+            0.08125925402165556
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.49067524611233637,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.49067524611233637
+          ],
+          [
+            "ga",
+            0.3228124279609147
+          ],
+          [
+            "maml",
+            0.1484740890671309
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje ?",
+        "gold": "maml",
+        "citation": "ga",
+        "path": [],
+        "trace": [],
+        "score": 0.5555828416047394,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.5555828416047394
+          ],
+          [
+            "rag",
+            0.2433979571495682
+          ],
+          [
+            "maml",
+            0.22324428795012213
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya  vina faida gani?",
+        "gold": "maml",
+        "citation": "cnn",
+        "path": [],
+        "trace": [],
+        "score": 0.7465784800564689,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.7465784800564689
+          ],
+          [
+            "prototype",
+            0.22000076882602576
+          ],
+          [
+            "contrastive",
+            0.06022440622902794
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [],
+        "trace": [],
+        "score": 0.5074335985813445,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.5074335985813445
+          ],
+          [
+            "contrastive",
+            0.4677979692292073
+          ],
+          [
+            "calibration",
+            0.1960497830439559
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [],
+        "trace": [],
+        "score": 0.8336245051557346,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.8336245051557346
+          ],
+          [
+            "cnn",
+            0.15462546683050954
+          ],
+          [
+            "ga",
+            0.09051677542469959
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": "calibration",
+        "path": [],
+        "trace": [],
+        "score": 0.8288061513790327,
+        "answer": "Feature calibration adjusts feature statistics using reference means and variances.",
+        "top": [
+          [
+            "calibration",
+            0.8288061513790327
+          ],
+          [
+            "prototype",
+            0.1828820600908096
+          ],
+          [
+            "overfit",
+            0.13386686027546757
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.3568733064635269,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "prototype",
+            0.3568733064635269
+          ],
+          [
+            "calibration",
+            0.3176815931927574
+          ],
+          [
+            "rag",
+            0.13624448024036948
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [],
+        "trace": [],
+        "score": 0.7189849725386053,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.7189849725386053
+          ],
+          [
+            "cnn",
+            0.14842237147075235
+          ],
+          [
+            "astar",
+            0.08120928767371778
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [],
+        "trace": [],
+        "score": 0.6956303470592794,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.6956303470592794
+          ],
+          [
+            "overfit",
+            0.20271562841952576
+          ],
+          [
+            "calibration",
+            0.09079544236683128
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [],
+        "trace": [],
+        "score": 0.773264046771929,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.773264046771929
+          ],
+          [
+            "maml",
+            0.11030968389582313
+          ],
+          [
+            "rag",
+            0.09275775911379842
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [],
+        "trace": [],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "proto_astar": {
+    "th": 0.4,
+    "alpha": 0.5,
+    "raw": {
+      "n": 26,
+      "correct": 23,
+      "answered": 22,
+      "errors": 1,
+      "hit3": 23,
+      "visits": 4.0
+    },
+    "masked": {
+      "n": 26,
+      "correct": 19,
+      "answered": 19,
+      "errors": 2,
+      "hit3": 20,
+      "visits": 4.0
+    },
+    "traces": [
+      {
+        "id": "rag_3",
+        "text": "RAG hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "score": 0.730376430714364,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.730376430714364
+          ],
+          [
+            "prototype",
+            0.15515366773341258
+          ],
+          [
+            "overfit",
+            0.1489860440355176
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini RAG hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "score": 0.851103399509464,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.851103399509464
+          ],
+          [
+            "overfit",
+            0.16039880655030275
+          ],
+          [
+            "maml",
+            0.032103037260947855
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "score": 0.6988832695288638,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.6988832695288638
+          ],
+          [
+            "overfit",
+            0.17048114588267854
+          ],
+          [
+            "contrastive",
+            0.14625189719050238
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "score": 0.7895438939531255,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.7895438939531255
+          ],
+          [
+            "calibration",
+            0.1581410774732998
+          ],
+          [
+            "mcts",
+            0.04649702428835702
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika BFS?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "score": 0.732634158127885,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.732634158127885
+          ],
+          [
+            "prototype",
+            0.13308894324620274
+          ],
+          [
+            "maml",
+            0.11528976446937449
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "score": 0.5990638370641599,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5990638370641599
+          ],
+          [
+            "mcts",
+            0.3316910554757086
+          ],
+          [
+            "contrastive",
+            0.1629567197852606
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "score": 0.763358897412441,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.763358897412441
+          ],
+          [
+            "ga",
+            0.14825615023282104
+          ],
+          [
+            "rag",
+            0.0727703321162822
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "score": 0.7746718924213116,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.7746718924213116
+          ],
+          [
+            "ga",
+            0.22119786876032077
+          ],
+          [
+            "bfs",
+            0.16385091008670466
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa MCTS?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "score": 0.5471017314082394,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.5471017314082394
+          ],
+          [
+            "kg",
+            0.312471410098095
+          ],
+          [
+            "ga",
+            0.156148019617361
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje Monte Carlo?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "score": 0.8753434433114231,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.8753434433114231
+          ],
+          [
+            "contrastive",
+            0.18429879434392202
+          ],
+          [
+            "ga",
+            0.09636101699124
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.776951865794297,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.776951865794297
+          ],
+          [
+            "maml",
+            0.09926707565835594
+          ],
+          [
+            "astar",
+            0.042111007071247104
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.8891416220275291,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.8891416220275291
+          ],
+          [
+            "bfs",
+            0.16912845985035121
+          ],
+          [
+            "kg",
+            0.0911488430097933
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa CNN?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.8049706645861265,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.8049706645861265
+          ],
+          [
+            "prototype",
+            0.1927725681455005
+          ],
+          [
+            "overfit",
+            0.09418520762213438
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.49067524611233637,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.49067524611233637
+          ],
+          [
+            "ga",
+            0.3228124279609147
+          ],
+          [
+            "maml",
+            0.1484740890671309
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje MAML?",
+        "gold": "maml",
+        "citation": "maml",
+        "path": [
+          "课程",
+          "小样本表示",
+          "maml",
+          "文档/maml"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "maml",
+          "文档/maml"
+        ],
+        "score": 0.5654117872810049,
+        "answer": "MAML learns an initialization that can adapt using a few gradient steps.",
+        "top": [
+          [
+            "maml",
+            0.5654117872810049
+          ],
+          [
+            "ga",
+            0.488551858301759
+          ],
+          [
+            "rag",
+            0.1577361730638387
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya MAML vina faida gani?",
+        "gold": "maml",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.6514383922012097,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.6514383922012097
+          ],
+          [
+            "maml",
+            0.3276142026389088
+          ],
+          [
+            "prototype",
+            0.12047661720953168
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.5074335985813445,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.5074335985813445
+          ],
+          [
+            "contrastive",
+            0.4677979692292073
+          ],
+          [
+            "calibration",
+            0.1960497830439559
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.8336245051557346,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.8336245051557346
+          ],
+          [
+            "cnn",
+            0.15462546683050954
+          ],
+          [
+            "ga",
+            0.09051677542469959
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": "calibration",
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.8288061513790327,
+        "answer": "Feature calibration adjusts feature statistics using reference means and variances.",
+        "top": [
+          [
+            "calibration",
+            0.8288061513790327
+          ],
+          [
+            "prototype",
+            0.1828820600908096
+          ],
+          [
+            "overfit",
+            0.13386686027546757
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.3568733064635269,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "prototype",
+            0.3568733064635269
+          ],
+          [
+            "calibration",
+            0.3176815931927574
+          ],
+          [
+            "rag",
+            0.13624448024036948
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "overfit",
+          "文档/overfit"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "overfit",
+          "文档/overfit"
+        ],
+        "score": 0.7189849725386053,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.7189849725386053
+          ],
+          [
+            "cnn",
+            0.14842237147075235
+          ],
+          [
+            "astar",
+            0.08120928767371778
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "score": 0.6956303470592794,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.6956303470592794
+          ],
+          [
+            "overfit",
+            0.20271562841952576
+          ],
+          [
+            "calibration",
+            0.09079544236683128
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "score": 0.773264046771929,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.773264046771929
+          ],
+          [
+            "maml",
+            0.11030968389582313
+          ],
+          [
+            "rag",
+            0.09275775911379842
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ],
+    "masked_traces": [
+      {
+        "id": "rag_3",
+        "text": "hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini  hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "score": 0.6555660789742532,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.6555660789742532
+          ],
+          [
+            "overfit",
+            0.10898747809025991
+          ],
+          [
+            "astar",
+            0.07184006301145132
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "score": 0.6988832695288638,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.6988832695288638
+          ],
+          [
+            "overfit",
+            0.17048114588267854
+          ],
+          [
+            "contrastive",
+            0.14625189719050238
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "score": 0.7895438939531255,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.7895438939531255
+          ],
+          [
+            "calibration",
+            0.1581410774732998
+          ],
+          [
+            "mcts",
+            0.04649702428835702
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika ?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "score": 0.5327699803515477,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5327699803515477
+          ],
+          [
+            "maml",
+            0.1568690959334725
+          ],
+          [
+            "prototype",
+            0.15341021214459155
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "score": 0.5990638370641599,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5990638370641599
+          ],
+          [
+            "mcts",
+            0.3316910554757086
+          ],
+          [
+            "contrastive",
+            0.1629567197852606
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje ?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "score": 0.45343347111602694,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.45343347111602694
+          ],
+          [
+            "ga",
+            0.20494720471538577
+          ],
+          [
+            "rag",
+            0.1824492603245166
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika ?",
+        "gold": "astar",
+        "citation": null,
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.34424255572336027,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "ga",
+            0.34424255572336027
+          ],
+          [
+            "bfs",
+            0.26301469457831006
+          ],
+          [
+            "astar",
+            0.2308706877868911
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa ?",
+        "gold": "mcts",
+        "citation": null,
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.34424255572336027,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "ga",
+            0.34424255572336027
+          ],
+          [
+            "bfs",
+            0.26301469457831006
+          ],
+          [
+            "astar",
+            0.2308706877868911
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje ?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "score": 0.5768152760178307,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.5768152760178307
+          ],
+          [
+            "contrastive",
+            0.24218590803501325
+          ],
+          [
+            "ga",
+            0.2114112647273016
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.776951865794297,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.776951865794297
+          ],
+          [
+            "maml",
+            0.09926707565835594
+          ],
+          [
+            "astar",
+            0.042111007071247104
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.8891416220275291,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.8891416220275291
+          ],
+          [
+            "bfs",
+            0.16912845985035121
+          ],
+          [
+            "kg",
+            0.0911488430097933
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa ?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.6379620291397927,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.6379620291397927
+          ],
+          [
+            "prototype",
+            0.3549268853364162
+          ],
+          [
+            "overfit",
+            0.08125925402165556
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.49067524611233637,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.49067524611233637
+          ],
+          [
+            "ga",
+            0.3228124279609147
+          ],
+          [
+            "maml",
+            0.1484740890671309
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje ?",
+        "gold": "maml",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.5555828416047394,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.5555828416047394
+          ],
+          [
+            "rag",
+            0.2433979571495682
+          ],
+          [
+            "maml",
+            0.22324428795012213
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya  vina faida gani?",
+        "gold": "maml",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.7465784800564689,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.7465784800564689
+          ],
+          [
+            "prototype",
+            0.22000076882602576
+          ],
+          [
+            "contrastive",
+            0.06022440622902794
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.5074335985813445,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.5074335985813445
+          ],
+          [
+            "contrastive",
+            0.4677979692292073
+          ],
+          [
+            "calibration",
+            0.1960497830439559
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.8336245051557346,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.8336245051557346
+          ],
+          [
+            "cnn",
+            0.15462546683050954
+          ],
+          [
+            "ga",
+            0.09051677542469959
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": "calibration",
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.8288061513790327,
+        "answer": "Feature calibration adjusts feature statistics using reference means and variances.",
+        "top": [
+          [
+            "calibration",
+            0.8288061513790327
+          ],
+          [
+            "prototype",
+            0.1828820600908096
+          ],
+          [
+            "overfit",
+            0.13386686027546757
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.3568733064635269,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "prototype",
+            0.3568733064635269
+          ],
+          [
+            "calibration",
+            0.3176815931927574
+          ],
+          [
+            "rag",
+            0.13624448024036948
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "overfit",
+          "文档/overfit"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "overfit",
+          "文档/overfit"
+        ],
+        "score": 0.7189849725386053,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.7189849725386053
+          ],
+          [
+            "cnn",
+            0.14842237147075235
+          ],
+          [
+            "astar",
+            0.08120928767371778
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "score": 0.6956303470592794,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.6956303470592794
+          ],
+          [
+            "overfit",
+            0.20271562841952576
+          ],
+          [
+            "calibration",
+            0.09079544236683128
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "score": 0.773264046771929,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.773264046771929
+          ],
+          [
+            "maml",
+            0.11030968389582313
+          ],
+          [
+            "rag",
+            0.09275775911379842
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "unique_astar": {
+    "th": 0.4,
+    "alpha": 0.5,
+    "raw": {
+      "n": 26,
+      "correct": 24,
+      "answered": 22,
+      "errors": 0,
+      "hit3": 23,
+      "visits": 4.0
+    },
+    "masked": {
+      "n": 26,
+      "correct": 19,
+      "answered": 19,
+      "errors": 2,
+      "hit3": 20,
+      "visits": 4.0
+    },
+    "traces": [
+      {
+        "id": "rag_3",
+        "text": "RAG hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "score": 0.730376430714364,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.730376430714364
+          ],
+          [
+            "prototype",
+            0.15515366773341258
+          ],
+          [
+            "overfit",
+            0.1489860440355176
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini RAG hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "score": 0.851103399509464,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.851103399509464
+          ],
+          [
+            "overfit",
+            0.16039880655030275
+          ],
+          [
+            "maml",
+            0.032103037260947855
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "score": 0.6988832695288638,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.6988832695288638
+          ],
+          [
+            "overfit",
+            0.17048114588267854
+          ],
+          [
+            "contrastive",
+            0.14625189719050238
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "score": 0.7895438939531255,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.7895438939531255
+          ],
+          [
+            "calibration",
+            0.1581410774732998
+          ],
+          [
+            "mcts",
+            0.04649702428835702
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika BFS?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "score": 0.732634158127885,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.732634158127885
+          ],
+          [
+            "prototype",
+            0.13308894324620274
+          ],
+          [
+            "maml",
+            0.11528976446937449
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "score": 0.5990638370641599,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5990638370641599
+          ],
+          [
+            "mcts",
+            0.3316910554757086
+          ],
+          [
+            "contrastive",
+            0.1629567197852606
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "score": 0.763358897412441,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.763358897412441
+          ],
+          [
+            "ga",
+            0.14825615023282104
+          ],
+          [
+            "rag",
+            0.0727703321162822
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika A star?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "score": 0.7746718924213116,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.7746718924213116
+          ],
+          [
+            "ga",
+            0.22119786876032077
+          ],
+          [
+            "bfs",
+            0.16385091008670466
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa MCTS?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "score": 0.5471017314082394,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.5471017314082394
+          ],
+          [
+            "kg",
+            0.312471410098095
+          ],
+          [
+            "ga",
+            0.156148019617361
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje Monte Carlo?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "score": 0.8753434433114231,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.8753434433114231
+          ],
+          [
+            "contrastive",
+            0.18429879434392202
+          ],
+          [
+            "ga",
+            0.09636101699124
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.776951865794297,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.776951865794297
+          ],
+          [
+            "maml",
+            0.09926707565835594
+          ],
+          [
+            "astar",
+            0.042111007071247104
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.8891416220275291,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.8891416220275291
+          ],
+          [
+            "bfs",
+            0.16912845985035121
+          ],
+          [
+            "kg",
+            0.0911488430097933
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa CNN?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.8049706645861265,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.8049706645861265
+          ],
+          [
+            "prototype",
+            0.1927725681455005
+          ],
+          [
+            "overfit",
+            0.09418520762213438
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.49067524611233637,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.49067524611233637
+          ],
+          [
+            "ga",
+            0.3228124279609147
+          ],
+          [
+            "maml",
+            0.1484740890671309
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje MAML?",
+        "gold": "maml",
+        "citation": "maml",
+        "path": [
+          "课程",
+          "小样本表示",
+          "maml",
+          "文档/maml"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "maml",
+          "文档/maml"
+        ],
+        "score": 0.5654117872810049,
+        "answer": "MAML learns an initialization that can adapt using a few gradient steps.",
+        "top": [
+          [
+            "maml",
+            0.5654117872810049
+          ],
+          [
+            "ga",
+            0.488551858301759
+          ],
+          [
+            "rag",
+            0.1577361730638387
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya MAML vina faida gani?",
+        "gold": "maml",
+        "citation": "maml",
+        "path": [
+          "课程",
+          "小样本表示",
+          "maml",
+          "文档/maml"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "maml",
+          "文档/maml"
+        ],
+        "score": 0.6169574796509947,
+        "answer": "MAML learns an initialization that can adapt using a few gradient steps.",
+        "top": [
+          [
+            "maml",
+            0.6169574796509947
+          ],
+          [
+            "cnn",
+            0.43673876065389133
+          ],
+          [
+            "overfit",
+            0.09068590185346505
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.5074335985813445,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.5074335985813445
+          ],
+          [
+            "contrastive",
+            0.4677979692292073
+          ],
+          [
+            "calibration",
+            0.1960497830439559
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.8336245051557346,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.8336245051557346
+          ],
+          [
+            "cnn",
+            0.15462546683050954
+          ],
+          [
+            "ga",
+            0.09051677542469959
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": "calibration",
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.8288061513790327,
+        "answer": "Feature calibration adjusts feature statistics using reference means and variances.",
+        "top": [
+          [
+            "calibration",
+            0.8288061513790327
+          ],
+          [
+            "prototype",
+            0.1828820600908096
+          ],
+          [
+            "overfit",
+            0.13386686027546757
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.3568733064635269,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "prototype",
+            0.3568733064635269
+          ],
+          [
+            "calibration",
+            0.3176815931927574
+          ],
+          [
+            "rag",
+            0.13624448024036948
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "overfit",
+          "文档/overfit"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "overfit",
+          "文档/overfit"
+        ],
+        "score": 0.7189849725386053,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.7189849725386053
+          ],
+          [
+            "cnn",
+            0.14842237147075235
+          ],
+          [
+            "astar",
+            0.08120928767371778
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "score": 0.6956303470592794,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.6956303470592794
+          ],
+          [
+            "overfit",
+            0.20271562841952576
+          ],
+          [
+            "calibration",
+            0.09079544236683128
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "score": 0.773264046771929,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.773264046771929
+          ],
+          [
+            "maml",
+            0.11030968389582313
+          ],
+          [
+            "rag",
+            0.09275775911379842
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ],
+    "masked_traces": [
+      {
+        "id": "rag_3",
+        "text": "hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "rag_4",
+        "text": "Kwa nini  hutafuta nyaraka?",
+        "gold": "rag",
+        "citation": "rag",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "rag",
+          "文档/rag"
+        ],
+        "score": 0.6555660789742532,
+        "answer": "RAG retrieves external documents before generating an answer.",
+        "top": [
+          [
+            "rag",
+            0.6555660789742532
+          ],
+          [
+            "overfit",
+            0.10898747809025991
+          ],
+          [
+            "astar",
+            0.07184006301145132
+          ]
+        ]
+      },
+      {
+        "id": "kg_3",
+        "text": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "score": 0.6988832695288638,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.6988832695288638
+          ],
+          [
+            "overfit",
+            0.17048114588267854
+          ],
+          [
+            "contrastive",
+            0.14625189719050238
+          ]
+        ]
+      },
+      {
+        "id": "kg_4",
+        "text": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "citation": "kg",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "kg",
+          "文档/kg"
+        ],
+        "score": 0.7895438939531255,
+        "answer": "A knowledge graph represents entities and relationships as triples.",
+        "top": [
+          [
+            "kg",
+            0.7895438939531255
+          ],
+          [
+            "calibration",
+            0.1581410774732998
+          ],
+          [
+            "mcts",
+            0.04649702428835702
+          ]
+        ]
+      },
+      {
+        "id": "bfs_3",
+        "text": "Foleni hutumikaje katika ?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "score": 0.5327699803515477,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5327699803515477
+          ],
+          [
+            "maml",
+            0.1568690959334725
+          ],
+          [
+            "prototype",
+            0.15341021214459155
+          ]
+        ]
+      },
+      {
+        "id": "bfs_4",
+        "text": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "citation": "bfs",
+        "path": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "bfs",
+          "文档/bfs"
+        ],
+        "score": 0.5990638370641599,
+        "answer": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+        "top": [
+          [
+            "bfs",
+            0.5990638370641599
+          ],
+          [
+            "mcts",
+            0.3316910554757086
+          ],
+          [
+            "contrastive",
+            0.1629567197852606
+          ]
+        ]
+      },
+      {
+        "id": "astar_3",
+        "text": "Makadirio h husaidiaje ?",
+        "gold": "astar",
+        "citation": "astar",
+        "path": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "astar",
+          "文档/astar"
+        ],
+        "score": 0.45343347111602694,
+        "answer": "A star ranks nodes by f equals g plus h.",
+        "top": [
+          [
+            "astar",
+            0.45343347111602694
+          ],
+          [
+            "ga",
+            0.20494720471538577
+          ],
+          [
+            "rag",
+            0.1824492603245166
+          ]
+        ]
+      },
+      {
+        "id": "astar_4",
+        "text": "Nodi huchaguliwaje katika ?",
+        "gold": "astar",
+        "citation": null,
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.34424255572336027,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "ga",
+            0.34424255572336027
+          ],
+          [
+            "bfs",
+            0.26301469457831006
+          ],
+          [
+            "astar",
+            0.2308706877868911
+          ]
+        ]
+      },
+      {
+        "id": "mcts_3",
+        "text": "Thamani za nodi hupatikanaje kwa ?",
+        "gold": "mcts",
+        "citation": null,
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.34424255572336027,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "ga",
+            0.34424255572336027
+          ],
+          [
+            "bfs",
+            0.26301469457831006
+          ],
+          [
+            "astar",
+            0.2308706877868911
+          ]
+        ]
+      },
+      {
+        "id": "mcts_4",
+        "text": "Uigaji husaidiaje ?",
+        "gold": "mcts",
+        "citation": "mcts",
+        "path": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "trace": [
+          "课程",
+          "搜索策略",
+          "mcts",
+          "文档/mcts"
+        ],
+        "score": 0.5768152760178307,
+        "answer": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+        "top": [
+          [
+            "mcts",
+            0.5768152760178307
+          ],
+          [
+            "contrastive",
+            0.24218590803501325
+          ],
+          [
+            "ga",
+            0.2114112647273016
+          ]
+        ]
+      },
+      {
+        "id": "ga_3",
+        "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.776951865794297,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.776951865794297
+          ],
+          [
+            "maml",
+            0.09926707565835594
+          ],
+          [
+            "astar",
+            0.042111007071247104
+          ]
+        ]
+      },
+      {
+        "id": "ga_4",
+        "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.8891416220275291,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.8891416220275291
+          ],
+          [
+            "bfs",
+            0.16912845985035121
+          ],
+          [
+            "kg",
+            0.0911488430097933
+          ]
+        ]
+      },
+      {
+        "id": "cnn_3",
+        "text": "Vipengele vya picha vinapatikanaje kwa ?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.6379620291397927,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.6379620291397927
+          ],
+          [
+            "prototype",
+            0.3549268853364162
+          ],
+          [
+            "overfit",
+            0.08125925402165556
+          ]
+        ]
+      },
+      {
+        "id": "cnn_4",
+        "text": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.49067524611233637,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.49067524611233637
+          ],
+          [
+            "ga",
+            0.3228124279609147
+          ],
+          [
+            "maml",
+            0.1484740890671309
+          ]
+        ]
+      },
+      {
+        "id": "maml_3",
+        "text": "Hatua chache za gradient husaidiaje ?",
+        "gold": "maml",
+        "citation": "ga",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "ga",
+          "文档/ga"
+        ],
+        "score": 0.5555828416047394,
+        "answer": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+        "top": [
+          [
+            "ga",
+            0.5555828416047394
+          ],
+          [
+            "rag",
+            0.2433979571495682
+          ],
+          [
+            "maml",
+            0.22324428795012213
+          ]
+        ]
+      },
+      {
+        "id": "maml_4",
+        "text": "Vigezo vya awali vya  vina faida gani?",
+        "gold": "maml",
+        "citation": "cnn",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "cnn",
+          "文档/cnn"
+        ],
+        "score": 0.7465784800564689,
+        "answer": "A convolutional neural network extracts local image features using convolution filters.",
+        "top": [
+          [
+            "cnn",
+            0.7465784800564689
+          ],
+          [
+            "prototype",
+            0.22000076882602576
+          ],
+          [
+            "contrastive",
+            0.06022440622902794
+          ]
+        ]
+      },
+      {
+        "id": "prototype_3",
+        "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.5074335985813445,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.5074335985813445
+          ],
+          [
+            "contrastive",
+            0.4677979692292073
+          ],
+          [
+            "calibration",
+            0.1960497830439559
+          ]
+        ]
+      },
+      {
+        "id": "prototype_4",
+        "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "citation": "prototype",
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.8336245051557346,
+        "answer": "A class prototype is the mean feature vector of its labeled support examples.",
+        "top": [
+          [
+            "prototype",
+            0.8336245051557346
+          ],
+          [
+            "cnn",
+            0.15462546683050954
+          ],
+          [
+            "ga",
+            0.09051677542469959
+          ]
+        ]
+      },
+      {
+        "id": "calibration_3",
+        "text": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "citation": "calibration",
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.8288061513790327,
+        "answer": "Feature calibration adjusts feature statistics using reference means and variances.",
+        "top": [
+          [
+            "calibration",
+            0.8288061513790327
+          ],
+          [
+            "prototype",
+            0.1828820600908096
+          ],
+          [
+            "overfit",
+            0.13386686027546757
+          ]
+        ]
+      },
+      {
+        "id": "calibration_4",
+        "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "prototype",
+          "文档/prototype"
+        ],
+        "score": 0.3568733064635269,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "prototype",
+            0.3568733064635269
+          ],
+          [
+            "calibration",
+            0.3176815931927574
+          ],
+          [
+            "rag",
+            0.13624448024036948
+          ]
+        ]
+      },
+      {
+        "id": "overfit_3",
+        "text": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "citation": "overfit",
+        "path": [
+          "课程",
+          "模型训练与优化",
+          "overfit",
+          "文档/overfit"
+        ],
+        "trace": [
+          "课程",
+          "模型训练与优化",
+          "overfit",
+          "文档/overfit"
+        ],
+        "score": 0.7189849725386053,
+        "answer": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+        "top": [
+          [
+            "overfit",
+            0.7189849725386053
+          ],
+          [
+            "cnn",
+            0.14842237147075235
+          ],
+          [
+            "astar",
+            0.08120928767371778
+          ]
+        ]
+      },
+      {
+        "id": "overfit_4",
+        "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_3",
+        "text": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "score": 0.6956303470592794,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.6956303470592794
+          ],
+          [
+            "overfit",
+            0.20271562841952576
+          ],
+          [
+            "calibration",
+            0.09079544236683128
+          ]
+        ]
+      },
+      {
+        "id": "contrastive_4",
+        "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "citation": "contrastive",
+        "path": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "trace": [
+          "课程",
+          "知识表示与检索",
+          "contrastive",
+          "文档/contrastive"
+        ],
+        "score": 0.773264046771929,
+        "answer": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+        "top": [
+          [
+            "contrastive",
+            0.773264046771929
+          ],
+          [
+            "maml",
+            0.11030968389582313
+          ],
+          [
+            "rag",
+            0.09275775911379842
+          ]
+        ]
+      },
+      {
+        "id": "unknown_2",
+        "text": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "unknown_3",
+        "text": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "citation": null,
+        "path": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "trace": [
+          "课程",
+          "小样本表示",
+          "calibration",
+          "文档/calibration"
+        ],
+        "score": 0.0,
+        "answer": "证据不足，建议补充问题中的术语或上下文。",
+        "top": [
+          [
+            "astar",
+            0.0
+          ],
+          [
+            "astar_noise",
+            0.0
+          ],
+          [
+            "bfs",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "bfs": {
+    "n": 26,
+    "correct": 23,
+    "answered": 22,
+    "errors": 1,
+    "hit3": 23,
+    "visits": 41.0
+  },
+  "sweep": {
+    "0.2": {
+      "n": 26,
+      "correct": 23,
+      "answered": 23,
+      "errors": 2,
+      "hit3": 23,
+      "visits": 4.0
+    },
+    "0.3": {
+      "n": 26,
+      "correct": 23,
+      "answered": 23,
+      "errors": 2,
+      "hit3": 23,
+      "visits": 4.0
+    },
+    "0.4": {
+      "n": 26,
+      "correct": 23,
+      "answered": 22,
+      "errors": 1,
+      "hit3": 23,
+      "visits": 4.0
+    },
+    "0.5": {
+      "n": 26,
+      "correct": 22,
+      "answered": 21,
+      "errors": 1,
+      "hit3": 23,
+      "visits": 4.0
+    },
+    "0.6": {
+      "n": 26,
+      "correct": 18,
+      "answered": 17,
+      "errors": 1,
+      "hit3": 23,
+      "visits": 4.0
+    },
+    "0.7": {
+      "n": 26,
+      "correct": 16,
+      "answered": 14,
+      "errors": 0,
+      "hit3": 23,
+      "visits": 4.0
+    },
+    "0.8": {
+      "n": 26,
+      "correct": 8,
+      "answered": 6,
+      "errors": 0,
+      "hit3": 23,
+      "visits": 4.0
+    }
+  }
+}

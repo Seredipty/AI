@@ -1,0 +1,2067 @@
+[
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "clean",
+    "key": "rag",
+    "claim": "RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "rag",
+    "claim": "Retrieval supplies evidence for answer generation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "clean",
+    "key": "kg",
+    "claim": "A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "kg",
+    "claim": "Triples connect entities through named relations.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "clean",
+    "key": "bfs",
+    "claim": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "bfs",
+    "claim": "A FIFO queue supports breadth first traversal.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "clean",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "astar",
+    "claim": "The priority combines path cost and estimated remaining cost.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "clean",
+    "key": "mcts",
+    "claim": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "mcts",
+    "claim": "Tree search uses simulated outcomes to update node values.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "clean",
+    "key": "ga",
+    "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "ga",
+    "claim": "Candidate solutions change through mutation and crossover.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "clean",
+    "key": "cnn",
+    "claim": "A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "cnn",
+    "claim": "Convolution filters identify local patterns in images.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "clean",
+    "key": "maml",
+    "claim": "MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "maml",
+    "claim": "Meta learning finds parameters suitable for rapid adaptation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "clean",
+    "key": "prototype",
+    "claim": "A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "prototype",
+    "claim": "A prototype averages support features within each class.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "clean",
+    "key": "calibration",
+    "claim": "Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "calibration",
+    "claim": "Reference statistics rescale feature dimensions.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "two",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples and Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "clean",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "overfit",
+    "claim": "A model may memorize training examples and fail on new data.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and RAG retrieves external documents before generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and A knowledge graph represents entities and relationships as triples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and Breadth first search uses a FIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and A star ranks nodes by f equals g plus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and Monte Carlo tree search repeats selection expansion simulation and backup.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and A convolutional neural network extracts local image features using convolution filters.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and MAML learns an initialization that can adapt using a few gradient steps.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and A class prototype is the mean feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and Feature calibration adjusts feature statistics using reference means and variances.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "two",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": true
+  },
+  {
+    "kind": "joined",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart and Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "clean",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "paraphrase",
+    "key": "contrastive",
+    "claim": "Related examples become closer while unrelated examples become farther apart.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "replacement",
+    "key": "bfs",
+    "claim": "Breadth first search uses a LIFO queue and expands nodes by depth.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "replacement",
+    "key": "astar",
+    "claim": "A star ranks nodes by f equals g minus h.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "replacement",
+    "key": "prototype",
+    "claim": "A class prototype is the maximum feature vector of its labeled support examples.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "replacement",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations apart and pushes negative representations apart.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "replacement",
+    "key": "contrastive",
+    "claim": "Contrastive learning pulls positive representations together and pushes negative representations together.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "replacement",
+    "key": "rag",
+    "claim": "RAG retrieves external documents after generating an answer.",
+    "whole": false,
+    "enhanced": false
+  },
+  {
+    "kind": "replacement",
+    "key": "overfit",
+    "claim": "Overfitting occurs when a model fits training data but generalizes well to unseen examples.",
+    "whole": false,
+    "enhanced": false
+  }
+]

@@ -1,0 +1,105 @@
+﻿序号	方法	题号	参考文档	返回文档
+1	lex_flat	unknown_3		
+2	unique_astar	calibration_3	calibration	calibration
+3	lex_flat	maml_3	maml	maml
+4	unique_astar	kg_3	kg	kg
+5	unique_astar	astar_4	astar	astar
+6	unique_astar	ga_3	ga	ga
+7	lex_flat	mcts_4	mcts	mcts
+8	unique_astar	ga_4	ga	ga
+9	unique_astar	maml_4	maml	maml
+10	proto_astar	rag_3	rag	rag
+11	dense_flat	bfs_4	bfs	bfs
+12	proto_astar	astar_4	astar	astar
+13	unique_astar	bfs_4	bfs	bfs
+14	lex_flat	rag_3	rag	rag
+15	dense_flat	cnn_3	cnn	cnn
+16	dense_flat	calibration_3	calibration	calibration
+17	proto_astar	prototype_3	prototype	prototype
+18	unique_astar	cnn_4	cnn	cnn
+19	dense_flat	prototype_3	prototype	prototype
+20	proto_astar	mcts_4	mcts	mcts
+21	proto_astar	unknown_3		
+22	proto_astar	ga_3	ga	ga
+23	lex_flat	maml_4	maml	maml
+24	unique_astar	kg_4	kg	kg
+25	proto_astar	contrastive_3	contrastive	contrastive
+26	dense_flat	astar_3	astar	astar
+27	unique_astar	astar_3	astar	astar
+28	proto_astar	overfit_4	overfit	
+29	lex_flat	mcts_3	mcts	mcts
+30	dense_flat	mcts_4	mcts	mcts
+31	proto_astar	prototype_4	prototype	prototype
+32	dense_flat	kg_4	kg	kg
+33	lex_flat	calibration_4	calibration	
+34	lex_flat	calibration_3	calibration	
+35	lex_flat	contrastive_4	contrastive	
+36	dense_flat	contrastive_4	contrastive	contrastive
+37	lex_flat	overfit_4	overfit	
+38	unique_astar	overfit_3	overfit	overfit
+39	proto_astar	maml_3	maml	maml
+40	lex_flat	prototype_4	prototype	
+41	unique_astar	prototype_4	prototype	prototype
+42	unique_astar	mcts_3	mcts	mcts
+43	proto_astar	calibration_3	calibration	calibration
+44	lex_flat	astar_3	astar	astar
+45	lex_flat	bfs_4	bfs	
+46	unique_astar	unknown_3		
+47	proto_astar	cnn_3	cnn	cnn
+48	lex_flat	cnn_3	cnn	cnn
+49	dense_flat	astar_4	astar	astar
+50	proto_astar	bfs_4	bfs	bfs
+51	lex_flat	overfit_3	overfit	overfit
+52	unique_astar	cnn_3	cnn	cnn
+53	unique_astar	calibration_4	calibration	
+54	dense_flat	unknown_3		
+55	lex_flat	ga_4	ga	
+56	unique_astar	rag_3	rag	rag
+57	dense_flat	maml_4	maml	cnn
+58	dense_flat	prototype_4	prototype	prototype
+59	unique_astar	mcts_4	mcts	mcts
+60	dense_flat	unknown_2		
+61	unique_astar	unknown_2		
+62	dense_flat	bfs_3	bfs	bfs
+63	proto_astar	unknown_2		
+64	proto_astar	calibration_4	calibration	
+65	proto_astar	mcts_3	mcts	mcts
+66	unique_astar	bfs_3	bfs	bfs
+67	dense_flat	maml_3	maml	maml
+68	dense_flat	ga_3	ga	ga
+69	proto_astar	overfit_3	overfit	overfit
+70	dense_flat	overfit_3	overfit	overfit
+71	dense_flat	rag_4	rag	rag
+72	lex_flat	contrastive_3	contrastive	
+73	dense_flat	overfit_4	overfit	
+74	lex_flat	bfs_3	bfs	bfs
+75	dense_flat	rag_3	rag	rag
+76	lex_flat	astar_4	astar	astar
+77	unique_astar	prototype_3	prototype	prototype
+78	proto_astar	kg_4	kg	kg
+79	proto_astar	cnn_4	cnn	cnn
+80	unique_astar	contrastive_3	contrastive	contrastive
+81	proto_astar	rag_4	rag	rag
+82	proto_astar	ga_4	ga	ga
+83	unique_astar	contrastive_4	contrastive	contrastive
+84	lex_flat	cnn_4	cnn	
+85	lex_flat	kg_4	kg	
+86	proto_astar	astar_3	astar	astar
+87	unique_astar	rag_4	rag	rag
+88	dense_flat	kg_3	kg	kg
+89	lex_flat	rag_4	rag	rag
+90	proto_astar	bfs_3	bfs	bfs
+91	dense_flat	mcts_3	mcts	mcts
+92	lex_flat	unknown_2		
+93	unique_astar	maml_3	maml	maml
+94	lex_flat	prototype_3	prototype	
+95	dense_flat	calibration_4	calibration	
+96	proto_astar	maml_4	maml	cnn
+97	dense_flat	contrastive_3	contrastive	contrastive
+98	proto_astar	kg_3	kg	kg
+99	dense_flat	cnn_4	cnn	cnn
+100	proto_astar	contrastive_4	contrastive	contrastive
+101	lex_flat	kg_3	kg	
+102	lex_flat	ga_3	ga	
+103	dense_flat	ga_4	ga	ga
+104	unique_astar	overfit_4	overfit	

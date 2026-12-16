@@ -1,0 +1,105 @@
+﻿序号	问题	返回内容	引用切题	证据充分	拒答合理	备注
+1	Dawa gani hutibu maumivu?	证据不足，建议补充问题中的术语或上下文。				
+2	Urekebishaji hubadilisha vipengele vipi?	Feature calibration adjusts feature statistics using reference means and variances.				
+3	Hatua chache za gradient husaidiaje MAML?	MAML learns an initialization that can adapt using a few gradient steps.				
+4	Maarifa huandikwaje katika grafu?	A knowledge graph represents entities and relationships as triples.				
+5	Nodi huchaguliwaje katika A star?	A star ranks nodes by f equals g plus h.				
+6	Uteuzi hutumikaje katika algoriti ya kijeni?	A genetic algorithm evolves candidate solutions through selection crossover and mutation.				
+7	Uigaji husaidiaje Monte Carlo?	Monte Carlo tree search repeats selection expansion simulation and backup.				
+8	Kwa nini algoriti ya kijeni hutumia mabadiliko?	A genetic algorithm evolves candidate solutions through selection crossover and mutation.				
+9	Vigezo vya awali vya MAML vina faida gani?	MAML learns an initialization that can adapt using a few gradient steps.				
+10	RAG hupataje taarifa za kujibu?	RAG retrieves external documents before generating an answer.				
+11	Utafutaji wa upana unaendaje?	Breadth first search uses a FIFO queue and expands nodes by depth.				
+12	Nodi huchaguliwaje katika A star?	A star ranks nodes by f equals g plus h.				
+13	Utafutaji wa upana unaendaje?	Breadth first search uses a FIFO queue and expands nodes by depth.				
+14	RAG hupataje taarifa za kujibu?	RAG retrieves external documents before generating an answer.				
+15	Vipengele vya picha vinapatikanaje kwa CNN?	A convolutional neural network extracts local image features using convolution filters.				
+16	Urekebishaji hubadilisha vipengele vipi?	Feature calibration adjusts feature statistics using reference means and variances.				
+17	Sampuli zenye lebo huunda nini kwa darasa?	A class prototype is the mean feature vector of its labeled support examples.				
+18	Konvolusheni husaidiaje katika picha?	A convolutional neural network extracts local image features using convolution filters.				
+19	Sampuli zenye lebo huunda nini kwa darasa?	A class prototype is the mean feature vector of its labeled support examples.				
+20	Uigaji husaidiaje Monte Carlo?	Monte Carlo tree search repeats selection expansion simulation and backup.				
+21	Dawa gani hutibu maumivu?	证据不足，建议补充问题中的术语或上下文。				
+22	Uteuzi hutumikaje katika algoriti ya kijeni?	A genetic algorithm evolves candidate solutions through selection crossover and mutation.				
+23	Vigezo vya awali vya MAML vina faida gani?	MAML learns an initialization that can adapt using a few gradient steps.				
+24	Mahusiano ya entiti yako wapi?	A knowledge graph represents entities and relationships as triples.				
+25	Kwa nini kutenganisha sampuli hasi?	Contrastive learning pulls positive representations together and pushes negative representations apart.				
+26	Makadirio h husaidiaje A star?	A star ranks nodes by f equals g plus h.				
+27	Makadirio h husaidiaje A star?	A star ranks nodes by f equals g plus h.				
+28	Kukariri mifano ya mafunzo kuna tatizo gani?	证据不足，建议补充问题中的术语或上下文。				
+29	Thamani za nodi hupatikanaje kwa MCTS?	Monte Carlo tree search repeats selection expansion simulation and backup.				
+30	Uigaji husaidiaje Monte Carlo?	Monte Carlo tree search repeats selection expansion simulation and backup.				
+31	Vipengele vya usaidizi vinawakilisha darasa vipi?	A class prototype is the mean feature vector of its labeled support examples.				
+32	Mahusiano ya entiti yako wapi?	A knowledge graph represents entities and relationships as triples.				
+33	Kwa nini kutumia takwimu rejea za vipengele?	证据不足，建议补充问题中的术语或上下文。				
+34	Urekebishaji hubadilisha vipengele vipi?	证据不足，建议补充问题中的术语或上下文。				
+35	Ujifunzaji hutumiaje jozi chanya na hasi?	证据不足，建议补充问题中的术语或上下文。				
+36	Ujifunzaji hutumiaje jozi chanya na hasi?	Contrastive learning pulls positive representations together and pushes negative representations apart.				
+37	Kukariri mifano ya mafunzo kuna tatizo gani?	证据不足，建议补充问题中的术语或上下文。				
+38	Data mpya hupima tatizo gani la kukariri?	Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.				
+39	Hatua chache za gradient husaidiaje MAML?	MAML learns an initialization that can adapt using a few gradient steps.				
+40	Vipengele vya usaidizi vinawakilisha darasa vipi?	证据不足，建议补充问题中的术语或上下文。				
+41	Vipengele vya usaidizi vinawakilisha darasa vipi?	A class prototype is the mean feature vector of its labeled support examples.				
+42	Thamani za nodi hupatikanaje kwa MCTS?	Monte Carlo tree search repeats selection expansion simulation and backup.				
+43	Urekebishaji hubadilisha vipengele vipi?	Feature calibration adjusts feature statistics using reference means and variances.				
+44	Makadirio h husaidiaje A star?	A star ranks nodes by f equals g plus h.				
+45	Utafutaji wa upana unaendaje?	证据不足，建议补充问题中的术语或上下文。				
+46	Dawa gani hutibu maumivu?	证据不足，建议补充问题中的术语或上下文。				
+47	Vipengele vya picha vinapatikanaje kwa CNN?	A convolutional neural network extracts local image features using convolution filters.				
+48	Vipengele vya picha vinapatikanaje kwa CNN?	A convolutional neural network extracts local image features using convolution filters.				
+49	Nodi huchaguliwaje katika A star?	A star ranks nodes by f equals g plus h.				
+50	Utafutaji wa upana unaendaje?	Breadth first search uses a FIFO queue and expands nodes by depth.				
+51	Data mpya hupima tatizo gani la kukariri?	Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.				
+52	Vipengele vya picha vinapatikanaje kwa CNN?	A convolutional neural network extracts local image features using convolution filters.				
+53	Kwa nini kutumia takwimu rejea za vipengele?	证据不足，建议补充问题中的术语或上下文。				
+54	Dawa gani hutibu maumivu?	证据不足，建议补充问题中的术语或上下文。				
+55	Kwa nini algoriti ya kijeni hutumia mabadiliko?	证据不足，建议补充问题中的术语或上下文。				
+56	RAG hupataje taarifa za kujibu?	RAG retrieves external documents before generating an answer.				
+57	Vigezo vya awali vya MAML vina faida gani?	A convolutional neural network extracts local image features using convolution filters.				
+58	Vipengele vya usaidizi vinawakilisha darasa vipi?	A class prototype is the mean feature vector of its labeled support examples.				
+59	Uigaji husaidiaje Monte Carlo?	Monte Carlo tree search repeats selection expansion simulation and backup.				
+60	Bei ya simu hii ni kiasi gani?	证据不足，建议补充问题中的术语或上下文。				
+61	Bei ya simu hii ni kiasi gani?	证据不足，建议补充问题中的术语或上下文。				
+62	Foleni hutumikaje katika BFS?	Breadth first search uses a FIFO queue and expands nodes by depth.				
+63	Bei ya simu hii ni kiasi gani?	证据不足，建议补充问题中的术语或上下文。				
+64	Kwa nini kutumia takwimu rejea za vipengele?	证据不足，建议补充问题中的术语或上下文。				
+65	Thamani za nodi hupatikanaje kwa MCTS?	Monte Carlo tree search repeats selection expansion simulation and backup.				
+66	Foleni hutumikaje katika BFS?	Breadth first search uses a FIFO queue and expands nodes by depth.				
+67	Hatua chache za gradient husaidiaje MAML?	MAML learns an initialization that can adapt using a few gradient steps.				
+68	Uteuzi hutumikaje katika algoriti ya kijeni?	A genetic algorithm evolves candidate solutions through selection crossover and mutation.				
+69	Data mpya hupima tatizo gani la kukariri?	Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.				
+70	Data mpya hupima tatizo gani la kukariri?	Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.				
+71	Kwa nini RAG hutafuta nyaraka?	RAG retrieves external documents before generating an answer.				
+72	Kwa nini kutenganisha sampuli hasi?	证据不足，建议补充问题中的术语或上下文。				
+73	Kukariri mifano ya mafunzo kuna tatizo gani?	证据不足，建议补充问题中的术语或上下文。				
+74	Foleni hutumikaje katika BFS?	Breadth first search uses a FIFO queue and expands nodes by depth.				
+75	RAG hupataje taarifa za kujibu?	RAG retrieves external documents before generating an answer.				
+76	Nodi huchaguliwaje katika A star?	A star ranks nodes by f equals g plus h.				
+77	Sampuli zenye lebo huunda nini kwa darasa?	A class prototype is the mean feature vector of its labeled support examples.				
+78	Mahusiano ya entiti yako wapi?	A knowledge graph represents entities and relationships as triples.				
+79	Konvolusheni husaidiaje katika picha?	A convolutional neural network extracts local image features using convolution filters.				
+80	Kwa nini kutenganisha sampuli hasi?	Contrastive learning pulls positive representations together and pushes negative representations apart.				
+81	Kwa nini RAG hutafuta nyaraka?	RAG retrieves external documents before generating an answer.				
+82	Kwa nini algoriti ya kijeni hutumia mabadiliko?	A genetic algorithm evolves candidate solutions through selection crossover and mutation.				
+83	Ujifunzaji hutumiaje jozi chanya na hasi?	Contrastive learning pulls positive representations together and pushes negative representations apart.				
+84	Konvolusheni husaidiaje katika picha?	证据不足，建议补充问题中的术语或上下文。				
+85	Mahusiano ya entiti yako wapi?	证据不足，建议补充问题中的术语或上下文。				
+86	Makadirio h husaidiaje A star?	A star ranks nodes by f equals g plus h.				
+87	Kwa nini RAG hutafuta nyaraka?	RAG retrieves external documents before generating an answer.				
+88	Maarifa huandikwaje katika grafu?	A knowledge graph represents entities and relationships as triples.				
+89	Kwa nini RAG hutafuta nyaraka?	RAG retrieves external documents before generating an answer.				
+90	Foleni hutumikaje katika BFS?	Breadth first search uses a FIFO queue and expands nodes by depth.				
+91	Thamani za nodi hupatikanaje kwa MCTS?	Monte Carlo tree search repeats selection expansion simulation and backup.				
+92	Bei ya simu hii ni kiasi gani?	证据不足，建议补充问题中的术语或上下文。				
+93	Hatua chache za gradient husaidiaje MAML?	MAML learns an initialization that can adapt using a few gradient steps.				
+94	Sampuli zenye lebo huunda nini kwa darasa?	证据不足，建议补充问题中的术语或上下文。				
+95	Kwa nini kutumia takwimu rejea za vipengele?	证据不足，建议补充问题中的术语或上下文。				
+96	Vigezo vya awali vya MAML vina faida gani?	A convolutional neural network extracts local image features using convolution filters.				
+97	Kwa nini kutenganisha sampuli hasi?	Contrastive learning pulls positive representations together and pushes negative representations apart.				
+98	Maarifa huandikwaje katika grafu?	A knowledge graph represents entities and relationships as triples.				
+99	Konvolusheni husaidiaje katika picha?	A convolutional neural network extracts local image features using convolution filters.				
+100	Ujifunzaji hutumiaje jozi chanya na hasi?	Contrastive learning pulls positive representations together and pushes negative representations apart.				
+101	Maarifa huandikwaje katika grafu?	证据不足，建议补充问题中的术语或上下文。				
+102	Uteuzi hutumikaje katika algoriti ya kijeni?	证据不足，建议补充问题中的术语或上下文。				
+103	Kwa nini algoriti ya kijeni hutumia mabadiliko?	A genetic algorithm evolves candidate solutions through selection crossover and mutation.				
+104	Kukariri mifano ya mafunzo kuna tatizo gani?	证据不足，建议补充问题中的术语或上下文。				

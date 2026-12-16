@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>课程证据检索实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.65 'Segoe UI','Microsoft YaHei',sans-serif;background:#f4f6f8;color:#152e42}main{max-width:1150px;margin:auto;padding:3vh 24px}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1,h2,p{margin:0}h1{font-size:28px}h2{font-size:17px;margin-bottom:12px}header{border-bottom:2px solid #183d54;padding-bottom:16px}small,label{font-size:13px;color:#476172}small{letter-spacing:.5px}button,select,textarea{font:inherit;color:inherit;background:white;border:1px solid #c4d2db;border-radius:6px;padding:8px 12px;max-width:100%}select,textarea{width:100%}textarea{resize:vertical;display:block}button{cursor:pointer;font-weight:600}button:hover{border-color:#007968;color:#007968}nav{justify-content:start;margin:18px 0}nav button{font-size:14px}article{display:grid;grid-template-columns:38% 1fr;gap:20px;align-items:start}section{background:white;border:1px solid #dbe2e6;border-radius:10px;padding:20px;min-width:0}label{display:block;margin:12px 0 4px}.line div{flex:1}.line div:first-child{flex:2}.go{margin-top:16px;width:100%;background:#0c4859;color:white;border:0;padding:11px}.go:hover{background:#006b66;color:white}#answer{font:21px/1.45 Georgia,"Microsoft YaHei",serif;padding:10px 0}#path{color:#006e62;font-weight:600;margin:10px 0}#review{color:#953d16;white-space:pre-line}#used{overflow-wrap:anywhere}hr{margin:16px 0;border:none;border-top:1px solid #dae3e9}b{color:#007568}li{padding-bottom:9px}ol{margin:0;padding-left:21px;font-size:14px}details{margin-top:10px}summary{cursor:pointer}footer{font-size:13px;color:#576e7b;margin:16px 0}@media(max-width:800px){article{grid-template-columns:1fr}main{padding:16px}}
+</style><main>
+<header><div><small>人工智能课程研究　 /　 SW → EN</small><h1>跨语言课程问答与证据追踪</h1></div><small>12 个概念　·　24 篇英文短文　·　26 道测试题</small></header>
+<nav>案例
+<button onclick="pick('kg_3')">无缩写检索</button>
+<button onclick="pick('maml_4')">高分误引</button>
+<button onclick="pick('overfit_4')">词表外拒答</button>
+<button onclick="pick('kg_3',1)">跨文档混入</button>
+<button onclick="pick('bfs_3',2)">同主题反例</button></nav>
+<article><section><h2>输入与对照条件</h2>
+<select id="sample" aria-label="测试题"></select>
+<label for="q">斯瓦希里语问题</label><textarea rows="2" id="q"></textarea>
+<div class="line"><div><label for="mode">检索与路径</label><select id="mode"><option value="astar">原型融合 + A*</option><option value="bfs">原型融合 + 穷举 BFS</option><option value="dense">向量检索</option><option value="baseline">关键词检索</option></select></div>
+<div><label for="th">拒答阈值</label><select id="th"><option>0.2</option><option>0.3</option><option selected>0.4</option><option>0.5</option><option>0.6</option><option>0.7</option></select></div></div>
+<label><input type="checkbox" id="mask"> 删除指定英文术语，观察检索变化</label>
+<label for="draft">待核查的英文草稿（可选）</label><textarea rows="4" id="draft" placeholder="可选用上方反例，或粘贴英文草稿。"></textarea>
+<button class="go" id="go">运行检索与核查</button></section>
+<section aria-live="polite"><div class="line"><h2 id="status">检索中</h2><small id="score"></small></div><small id="used"></small><p id="answer"></p>
+<div id="path"></div><p id="review"></p><details id="history"><summary id="count"></summary><p id="trace"></p></details>
+<hr><h2>原始相似度前三名</h2><ol id="top"></ol>
+</section></article><footer>使用随附的本地编码器和课程短文。回答直接摘录原文。相似度不代表答案正确的概率，未触发核查规则的草稿仍可能有误。</footer>
+</main><script>
+const el=id=>document.getElementById(id), put=(id,t)=>el(id).textContent=t;
+el('mode').add(new Option('问句去重 + 原型 + A*','unique'));
+let samples=[],seq=0;
+function pick(id,test=0){
+ el('sample').value=id;el('q').value=samples.find(s=>s.id==id).text;
+ el('draft').value=['','A knowledge graph represents entities and relationships as triples. A convolutional neural network extracts local image features using convolution filters.','Breadth first search uses a LIFO queue and expands nodes by depth.'][test];
+ el('mask').checked=false;el('mode').value='astar';el('th').value='0.4';run()
+}
+async function run(){
+ const mode=el('mode').value,n=++seq;
+ el('th').disabled=mode=='baseline';
+ try{
+ const r=await (await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:el('q').value,mode,threshold:el('th').value,masked:el('mask').checked,draft:el('draft').value})})).json();
+ if(n!==seq)return;
+ if(r.error)throw Error(r.error);
+ put('status',r.citation?'引用文档 / '+r.citation:'证据不足 · 拒答');
+ put('score','得分 '+r.score.toFixed(3)+'　'+(mode=='baseline'?'须大于 0':'阈值 '+el('th').value));put('used',r.input);
+ put('answer',r.answer);put('path',r.path.length?(r.citation?'':'未采纳的候选　')+r.path.join(' → '):'直接排序，未遍历目录');
+ put('review',r.review?(r.review.issues.join('\n')||'未触发风险规则，请继续核对关键术语。'):'');
+ el('history').hidden=!r.trace.length;put('count','访问 '+r.trace.length+' 个节点　查看顺序');put('trace',r.trace.join(' → '));
+ el('top').replaceChildren(...r.candidates.map(c=>{const li=document.createElement('li'),b=document.createElement('b');b.textContent=c.id+'　'+c.score.toFixed(3);li.append(b,document.createElement('br'),c.text);return li}))
+ }catch(e){put('status','未取得新结果');put('answer',e.message);for(const k of ['top','score','used','path','review','count','trace'])put(k,'')}
+}
+el('sample').onchange=e=>pick(e.target.value);el('go').onclick=run;
+for(const id of ['mode','th','mask'])el(id).onchange=run;
+fetch('/samples').then(r=>r.json()).then(ls=>{samples=ls;for(const s of ls)el('sample').add(new Option(s.id+'　'+s.text,s.id));pick('kg_3')})
+</script></html>
