@@ -1,0 +1,452 @@
+[
+  {
+    "question": "RAG hupataje taarifa za kujibu?",
+    "kind": "原题",
+    "gold": "rag",
+    "similarity": 0.730376430714364,
+    "coverage": 0.25,
+    "original": "rag",
+    "filtered": null
+  },
+  {
+    "question": "Kwa nini RAG hutafuta nyaraka?",
+    "kind": "原题",
+    "gold": "rag",
+    "similarity": 0.851103399509464,
+    "coverage": 0.6666666666666666,
+    "original": "rag",
+    "filtered": "rag"
+  },
+  {
+    "question": "Maarifa huandikwaje katika grafu?",
+    "kind": "原题",
+    "gold": "kg",
+    "similarity": 0.6988832695288638,
+    "coverage": 0.6666666666666666,
+    "original": "kg",
+    "filtered": "kg"
+  },
+  {
+    "question": "Mahusiano ya entiti yako wapi?",
+    "kind": "原题",
+    "gold": "kg",
+    "similarity": 0.7895438939531255,
+    "coverage": 0.5,
+    "original": "kg",
+    "filtered": "kg"
+  },
+  {
+    "question": "Foleni hutumikaje katika BFS?",
+    "kind": "原题",
+    "gold": "bfs",
+    "similarity": 0.732634158127885,
+    "coverage": 1.0,
+    "original": "bfs",
+    "filtered": "bfs"
+  },
+  {
+    "question": "Utafutaji wa upana unaendaje?",
+    "kind": "原题",
+    "gold": "bfs",
+    "similarity": 0.5990638370641599,
+    "coverage": 0.6666666666666666,
+    "original": "bfs",
+    "filtered": "bfs"
+  },
+  {
+    "question": "Makadirio h husaidiaje A star?",
+    "kind": "原题",
+    "gold": "astar",
+    "similarity": 0.763358897412441,
+    "coverage": 1.0,
+    "original": "astar",
+    "filtered": "astar"
+  },
+  {
+    "question": "Nodi huchaguliwaje katika A star?",
+    "kind": "原题",
+    "gold": "astar",
+    "similarity": 0.7746718924213116,
+    "coverage": 0.6666666666666666,
+    "original": "astar",
+    "filtered": "astar"
+  },
+  {
+    "question": "Thamani za nodi hupatikanaje kwa MCTS?",
+    "kind": "原题",
+    "gold": "mcts",
+    "similarity": 0.5471017314082394,
+    "coverage": 0.5,
+    "original": "mcts",
+    "filtered": "mcts"
+  },
+  {
+    "question": "Uigaji husaidiaje Monte Carlo?",
+    "kind": "原题",
+    "gold": "mcts",
+    "similarity": 0.8753434433114231,
+    "coverage": 1.0,
+    "original": "mcts",
+    "filtered": "mcts"
+  },
+  {
+    "question": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+    "kind": "原题",
+    "gold": "ga",
+    "similarity": 0.776951865794297,
+    "coverage": 1.0,
+    "original": "ga",
+    "filtered": "ga"
+  },
+  {
+    "question": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+    "kind": "原题",
+    "gold": "ga",
+    "similarity": 0.8891416220275291,
+    "coverage": 1.0,
+    "original": "ga",
+    "filtered": "ga"
+  },
+  {
+    "question": "Vipengele vya picha vinapatikanaje kwa CNN?",
+    "kind": "原题",
+    "gold": "cnn",
+    "similarity": 0.8049706645861265,
+    "coverage": 0.8,
+    "original": "cnn",
+    "filtered": "cnn"
+  },
+  {
+    "question": "Konvolusheni husaidiaje katika picha?",
+    "kind": "原题",
+    "gold": "cnn",
+    "similarity": 0.49067524611233637,
+    "coverage": 1.0,
+    "original": "cnn",
+    "filtered": "cnn"
+  },
+  {
+    "question": "Hatua chache za gradient husaidiaje MAML?",
+    "kind": "原题",
+    "gold": "maml",
+    "similarity": 0.5654117872810049,
+    "coverage": 0.8,
+    "original": "maml",
+    "filtered": "maml"
+  },
+  {
+    "question": "Vigezo vya awali vya MAML vina faida gani?",
+    "kind": "原题",
+    "gold": "maml",
+    "similarity": 0.6514383922012097,
+    "coverage": 0.42857142857142855,
+    "original": "cnn",
+    "filtered": null
+  },
+  {
+    "question": "Sampuli zenye lebo huunda nini kwa darasa?",
+    "kind": "原题",
+    "gold": "prototype",
+    "similarity": 0.5074335985813445,
+    "coverage": 0.4,
+    "original": "prototype",
+    "filtered": null
+  },
+  {
+    "question": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+    "kind": "原题",
+    "gold": "prototype",
+    "similarity": 0.8336245051557346,
+    "coverage": 0.8,
+    "original": "prototype",
+    "filtered": "prototype"
+  },
+  {
+    "question": "Urekebishaji hubadilisha vipengele vipi?",
+    "kind": "原题",
+    "gold": "calibration",
+    "similarity": 0.8288061513790327,
+    "coverage": 0.6666666666666666,
+    "original": "calibration",
+    "filtered": "calibration"
+  },
+  {
+    "question": "Kwa nini kutumia takwimu rejea za vipengele?",
+    "kind": "原题",
+    "gold": "calibration",
+    "similarity": 0.3568733064635269,
+    "coverage": 0.25,
+    "original": null,
+    "filtered": null
+  },
+  {
+    "question": "Data mpya hupima tatizo gani la kukariri?",
+    "kind": "原题",
+    "gold": "overfit",
+    "similarity": 0.7189849725386053,
+    "coverage": 0.4,
+    "original": "overfit",
+    "filtered": null
+  },
+  {
+    "question": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+    "kind": "原题",
+    "gold": "overfit",
+    "similarity": 0.0,
+    "coverage": 0.0,
+    "original": null,
+    "filtered": null
+  },
+  {
+    "question": "Kwa nini kutenganisha sampuli hasi?",
+    "kind": "原题",
+    "gold": "contrastive",
+    "similarity": 0.6956303470592794,
+    "coverage": 0.6666666666666666,
+    "original": "contrastive",
+    "filtered": "contrastive"
+  },
+  {
+    "question": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+    "kind": "原题",
+    "gold": "contrastive",
+    "similarity": 0.773264046771929,
+    "coverage": 0.6,
+    "original": "contrastive",
+    "filtered": "contrastive"
+  },
+  {
+    "question": "Bei ya simu hii ni kiasi gani?",
+    "kind": "原题",
+    "gold": null,
+    "similarity": 0.0,
+    "coverage": 0.0,
+    "original": null,
+    "filtered": null
+  },
+  {
+    "question": "Dawa gani hutibu maumivu?",
+    "kind": "原题",
+    "gold": null,
+    "similarity": 0.0,
+    "coverage": 0.0,
+    "original": null,
+    "filtered": null
+  },
+  {
+    "question": "RAG ni nini?",
+    "kind": "定义",
+    "gold": "rag",
+    "similarity": 0.730376430714364,
+    "coverage": 1.0,
+    "original": "rag",
+    "filtered": "rag"
+  },
+  {
+    "question": "Kozi ya RAG inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.730376430714364,
+    "coverage": 0.25,
+    "original": "rag",
+    "filtered": null
+  },
+  {
+    "question": "Knowledge graph ni nini?",
+    "kind": "定义",
+    "gold": "kg",
+    "similarity": 0.3882385481543322,
+    "coverage": 1.0,
+    "original": null,
+    "filtered": null
+  },
+  {
+    "question": "Kozi ya Knowledge graph inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.3882385481543322,
+    "coverage": 0.4,
+    "original": null,
+    "filtered": null
+  },
+  {
+    "question": "BFS ni nini?",
+    "kind": "定义",
+    "gold": "bfs",
+    "similarity": 0.6237769849190213,
+    "coverage": 1.0,
+    "original": "bfs",
+    "filtered": "bfs"
+  },
+  {
+    "question": "Kozi ya BFS inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.6237769849190213,
+    "coverage": 0.25,
+    "original": "bfs",
+    "filtered": null
+  },
+  {
+    "question": "A star ni nini?",
+    "kind": "定义",
+    "gold": "astar",
+    "similarity": 0.8053855675218404,
+    "coverage": 1.0,
+    "original": "astar",
+    "filtered": "astar"
+  },
+  {
+    "question": "Kozi ya A star inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.8053855675218404,
+    "coverage": 0.25,
+    "original": "astar",
+    "filtered": null
+  },
+  {
+    "question": "MCTS ni nini?",
+    "kind": "定义",
+    "gold": "mcts",
+    "similarity": 0.7776486258462013,
+    "coverage": 1.0,
+    "original": "mcts",
+    "filtered": "mcts"
+  },
+  {
+    "question": "Kozi ya MCTS inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.7776486258462013,
+    "coverage": 0.25,
+    "original": "mcts",
+    "filtered": null
+  },
+  {
+    "question": "Genetic algorithm ni nini?",
+    "kind": "定义",
+    "gold": "ga",
+    "similarity": 0.6972330839840195,
+    "coverage": 1.0,
+    "original": "ga",
+    "filtered": "ga"
+  },
+  {
+    "question": "Kozi ya Genetic algorithm inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.6972330839840195,
+    "coverage": 0.4,
+    "original": "ga",
+    "filtered": null
+  },
+  {
+    "question": "CNN ni nini?",
+    "kind": "定义",
+    "gold": "cnn",
+    "similarity": 0.38317062106574185,
+    "coverage": 1.0,
+    "original": null,
+    "filtered": null
+  },
+  {
+    "question": "Kozi ya CNN inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.38317062106574185,
+    "coverage": 0.25,
+    "original": null,
+    "filtered": null
+  },
+  {
+    "question": "MAML ni nini?",
+    "kind": "定义",
+    "gold": "maml",
+    "similarity": 0.8306325513313548,
+    "coverage": 1.0,
+    "original": "maml",
+    "filtered": "maml"
+  },
+  {
+    "question": "Kozi ya MAML inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.8306325513313548,
+    "coverage": 0.25,
+    "original": "maml",
+    "filtered": null
+  },
+  {
+    "question": "Prototype ni nini?",
+    "kind": "定义",
+    "gold": "prototype",
+    "similarity": 0.57209104676775,
+    "coverage": 1.0,
+    "original": "prototype",
+    "filtered": "prototype"
+  },
+  {
+    "question": "Kozi ya Prototype inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.57209104676775,
+    "coverage": 0.25,
+    "original": "prototype",
+    "filtered": null
+  },
+  {
+    "question": "Calibration ni nini?",
+    "kind": "定义",
+    "gold": "calibration",
+    "similarity": 0.6419154974051031,
+    "coverage": 1.0,
+    "original": "calibration",
+    "filtered": "calibration"
+  },
+  {
+    "question": "Kozi ya Calibration inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.6419154974051031,
+    "coverage": 0.25,
+    "original": "calibration",
+    "filtered": null
+  },
+  {
+    "question": "Overfitting ni nini?",
+    "kind": "定义",
+    "gold": "overfit",
+    "similarity": 0.4205403300786934,
+    "coverage": 1.0,
+    "original": "calibration",
+    "filtered": "calibration"
+  },
+  {
+    "question": "Kozi ya Overfitting inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.4205403300786934,
+    "coverage": 0.25,
+    "original": "calibration",
+    "filtered": null
+  },
+  {
+    "question": "Contrastive learning ni nini?",
+    "kind": "定义",
+    "gold": "contrastive",
+    "similarity": 0.5139453374784582,
+    "coverage": 1.0,
+    "original": "contrastive",
+    "filtered": "contrastive"
+  },
+  {
+    "question": "Kozi ya Contrastive learning inaanza lini?",
+    "kind": "开课时间",
+    "gold": null,
+    "similarity": 0.5139453374784582,
+    "coverage": 0.4,
+    "original": "contrastive",
+    "filtered": null
+  }
+]
