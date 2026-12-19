@@ -61,7 +61,7 @@ class Engine:
   corrected=answer if check['status']=='supported_candidate' and not draft else evidence or '证据不足，暂不回答。'
   return dict(question=q,method=method,results=rows,accepted=accepted,answer=answer,mode=mode,warning=warning,draft=candidate,check=check,corrected=corrected,citation=best['id'] if accepted else None)
 
- def review_sentences(self,claim,evidence):
+ def review_sentences(self,claim,evidence,nearest_min=.65,margin=.12):
   result=self.check(claim,evidence)
   parts=[s.strip() for s in re.split(r'(?<=[.!?])\s+|\n+',claim) if s.strip()]
   result['sentences']=[]
@@ -69,7 +69,7 @@ class Engine:
    r=self.check(s,evidence)
    v=self.encode(s)
    nearest=max((dot(v,self.encode(d['text'])),d['id']) for d in self.docs if d['quality']==1)
-   if nearest[0]>.65 and nearest[0]>r['score']+.12:
+   if nearest[0]>nearest_min and nearest[0]>r['score']+margin:
     r['issues'].append('更接近另一篇文档 '+nearest[1])
     r['status']='risk'
     if len(parts)==1:

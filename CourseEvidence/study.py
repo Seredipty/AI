@@ -40,8 +40,9 @@ class Study:
                     target=norm([(1-alpha)*x+alpha*y for x,y in zip(target,self.support[k])])
                 scores[k]=dot(v,target)
         return sorted(scores.items(),key=lambda r:(-r[1],r[0]))
-    def search(self,rank,method='astar'):
+    def search(self,rank,method='astar',penalty=.2):
         """Find the lowest cost leaf. BFS enumerates, A* uses an optimistic subtree bound."""
+        if penalty<0:raise ValueError('Penalty must be nonnegative')
         sc=dict(rank)
         best={k:max(sc[k],sc[k+'_noise']) for k in self.support}
         for k,cs in GROUPS.items():best[k]=max(best[c] for c in cs)
@@ -53,14 +54,14 @@ class Study:
             k=path[-1];trace.append(k)
             if k.startswith('文档/'):
                 key=k[3:]
-                leaves.append((4-sc[key]+(.2 if key.endswith('_noise') else 0),path))
+                leaves.append((4-sc[key]+(penalty if key.endswith('_noise') else 0),path))
                 if method=='astar':break
                 continue
             for nxt in self.edges[k]:
                 new=path+(nxt,)
                 if method=='bfs':queue.append(new)
                 else:
-                    cost=4-best[nxt] if nxt in best else 4-sc[nxt[3:]]+(.2 if nxt.endswith('_noise') else 0)
+                    cost=4-best[nxt] if nxt in best else 4-sc[nxt[3:]]+(penalty if nxt.endswith('_noise') else 0)
                     heapq.heappush(queue,(cost,new))
         cost,path=min(leaves)
         return path[-1][3:],list(path),trace

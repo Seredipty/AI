@@ -5,7 +5,7 @@ def main():
     output={}
     for seed in [42,43,44,45,46]:
         with tempfile.TemporaryDirectory() as tmp:
-            for f in ['train.py','engine.py','seed_data.py']:
+            for f in ['train.py','engine.py','seed_data.py','study.py']:
                 shutil.copy2(ROOT/f,tmp)
             subprocess.run([sys.executable,'train.py',str(seed)],cwd=tmp,check=True)
             model=json.loads((__import__('pathlib').Path(tmp)/'encoder.json').read_text())

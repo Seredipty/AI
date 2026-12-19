@@ -1,0 +1,1615 @@
+{
+  "tuned": {
+    "lex": {
+      "thresholds": [
+        0.18
+      ],
+      "raw": {
+        "counts": [
+          8
+        ],
+        "mean": 30.76923076923077,
+        "sd": null
+      },
+      "masked": {
+        "counts": [
+          4
+        ],
+        "mean": 15.384615384615385,
+        "sd": null
+      }
+    },
+    "previous": {
+      "thresholds": [
+        0.42,
+        0.49,
+        0.39,
+        0.38,
+        0.52
+      ],
+      "raw": {
+        "counts": [
+          23,
+          22,
+          22,
+          22,
+          21
+        ],
+        "mean": 84.61538461538461,
+        "sd": 2.7196414661021064
+      },
+      "masked": {
+        "counts": [
+          19,
+          16,
+          17,
+          17,
+          16
+        ],
+        "mean": 65.38461538461539,
+        "sd": 4.710557197659958
+      }
+    },
+    "random": {
+      "thresholds": [
+        0.43,
+        0.49,
+        0.4,
+        0.38,
+        0.52
+      ],
+      "raw": {
+        "counts": [
+          23,
+          22,
+          22,
+          22,
+          21
+        ],
+        "mean": 84.61538461538461,
+        "sd": 2.7196414661021064
+      },
+      "masked": {
+        "counts": [
+          19,
+          16,
+          17,
+          17,
+          16
+        ],
+        "mean": 65.38461538461539,
+        "sd": 4.710557197659958
+      }
+    },
+    "topic": {
+      "thresholds": [
+        0.42,
+        0.49,
+        0.4,
+        0.38,
+        0.53
+      ],
+      "raw": {
+        "counts": [
+          23,
+          22,
+          22,
+          22,
+          21
+        ],
+        "mean": 84.61538461538461,
+        "sd": 2.7196414661021064
+      },
+      "masked": {
+        "counts": [
+          19,
+          16,
+          17,
+          17,
+          16
+        ],
+        "mean": 65.38461538461539,
+        "sd": 4.710557197659958
+      }
+    },
+    "previous-lex": {
+      "raw": [
+        53.8462,
+        32.3077,
+        74.6154
+      ],
+      "masked": [
+        50.0,
+        23.8462,
+        73.8462
+      ]
+    },
+    "topic-previous": {
+      "raw": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "masked": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "random-previous": {
+      "raw": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "masked": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "positive": {
+    "lex": {
+      "thresholds": [
+        0
+      ],
+      "raw": {
+        "counts": [
+          10
+        ],
+        "mean": 38.46153846153846,
+        "sd": null
+      },
+      "masked": {
+        "counts": [
+          5
+        ],
+        "mean": 19.23076923076923,
+        "sd": null
+      }
+    },
+    "previous": {
+      "thresholds": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw": {
+        "counts": [
+          23,
+          22,
+          22,
+          22,
+          23
+        ],
+        "mean": 86.15384615384616,
+        "sd": 2.10662522117372
+      },
+      "masked": {
+        "counts": [
+          19,
+          18,
+          17,
+          17,
+          21
+        ],
+        "mean": 70.76923076923077,
+        "sd": 6.4358463579544285
+      }
+    },
+    "random": {
+      "thresholds": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw": {
+        "counts": [
+          23,
+          22,
+          22,
+          22,
+          23
+        ],
+        "mean": 86.15384615384616,
+        "sd": 2.10662522117372
+      },
+      "masked": {
+        "counts": [
+          19,
+          18,
+          17,
+          17,
+          21
+        ],
+        "mean": 70.76923076923077,
+        "sd": 6.4358463579544285
+      }
+    },
+    "topic": {
+      "thresholds": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "raw": {
+        "counts": [
+          23,
+          22,
+          22,
+          22,
+          23
+        ],
+        "mean": 86.15384615384616,
+        "sd": 2.10662522117372
+      },
+      "masked": {
+        "counts": [
+          19,
+          18,
+          17,
+          17,
+          21
+        ],
+        "mean": 70.76923076923077,
+        "sd": 6.4358463579544285
+      }
+    },
+    "previous-lex": {
+      "raw": [
+        47.6923,
+        21.5385,
+        72.3077
+      ],
+      "masked": [
+        51.5385,
+        26.1538,
+        73.8462
+      ]
+    },
+    "topic-previous": {
+      "raw": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "masked": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "random-previous": {
+      "raw": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "masked": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "order": [
+    "correct citation",
+    "correct refusal",
+    "wrong citation",
+    "false refusal"
+  ],
+  "probe": {
+    "rows": [
+      {
+        "group": "original",
+        "question": "RAG hupataje taarifa za kujibu?",
+        "gold": "rag",
+        "coverage": 0.25,
+        "score": 0.730376430714364,
+        "citation": "rag"
+      },
+      {
+        "group": "original",
+        "question": "Kwa nini RAG hutafuta nyaraka?",
+        "gold": "rag",
+        "coverage": 0.6666666666666666,
+        "score": 0.851103399509464,
+        "citation": "rag"
+      },
+      {
+        "group": "original",
+        "question": "Maarifa huandikwaje katika grafu?",
+        "gold": "kg",
+        "coverage": 0.6666666666666666,
+        "score": 0.6988832695288638,
+        "citation": "kg"
+      },
+      {
+        "group": "original",
+        "question": "Mahusiano ya entiti yako wapi?",
+        "gold": "kg",
+        "coverage": 0.5,
+        "score": 0.7895438939531255,
+        "citation": "kg"
+      },
+      {
+        "group": "original",
+        "question": "Foleni hutumikaje katika BFS?",
+        "gold": "bfs",
+        "coverage": 1.0,
+        "score": 0.732634158127885,
+        "citation": "bfs"
+      },
+      {
+        "group": "original",
+        "question": "Utafutaji wa upana unaendaje?",
+        "gold": "bfs",
+        "coverage": 0.6666666666666666,
+        "score": 0.5990638370641599,
+        "citation": "bfs"
+      },
+      {
+        "group": "original",
+        "question": "Makadirio h husaidiaje A star?",
+        "gold": "astar",
+        "coverage": 1.0,
+        "score": 0.763358897412441,
+        "citation": "astar"
+      },
+      {
+        "group": "original",
+        "question": "Nodi huchaguliwaje katika A star?",
+        "gold": "astar",
+        "coverage": 0.6666666666666666,
+        "score": 0.7746718924213116,
+        "citation": "astar"
+      },
+      {
+        "group": "original",
+        "question": "Thamani za nodi hupatikanaje kwa MCTS?",
+        "gold": "mcts",
+        "coverage": 0.5,
+        "score": 0.5471017314082394,
+        "citation": "mcts"
+      },
+      {
+        "group": "original",
+        "question": "Uigaji husaidiaje Monte Carlo?",
+        "gold": "mcts",
+        "coverage": 1.0,
+        "score": 0.8753434433114231,
+        "citation": "mcts"
+      },
+      {
+        "group": "original",
+        "question": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+        "gold": "ga",
+        "coverage": 1.0,
+        "score": 0.776951865794297,
+        "citation": "ga"
+      },
+      {
+        "group": "original",
+        "question": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+        "gold": "ga",
+        "coverage": 1.0,
+        "score": 0.8891416220275291,
+        "citation": "ga"
+      },
+      {
+        "group": "original",
+        "question": "Vipengele vya picha vinapatikanaje kwa CNN?",
+        "gold": "cnn",
+        "coverage": 0.8,
+        "score": 0.8049706645861265,
+        "citation": "cnn"
+      },
+      {
+        "group": "original",
+        "question": "Konvolusheni husaidiaje katika picha?",
+        "gold": "cnn",
+        "coverage": 1.0,
+        "score": 0.49067524611233637,
+        "citation": "cnn"
+      },
+      {
+        "group": "original",
+        "question": "Hatua chache za gradient husaidiaje MAML?",
+        "gold": "maml",
+        "coverage": 0.8,
+        "score": 0.5654117872810049,
+        "citation": "maml"
+      },
+      {
+        "group": "original",
+        "question": "Vigezo vya awali vya MAML vina faida gani?",
+        "gold": "maml",
+        "coverage": 0.42857142857142855,
+        "score": 0.6514383922012097,
+        "citation": "cnn"
+      },
+      {
+        "group": "original",
+        "question": "Sampuli zenye lebo huunda nini kwa darasa?",
+        "gold": "prototype",
+        "coverage": 0.4,
+        "score": 0.5074335985813445,
+        "citation": "prototype"
+      },
+      {
+        "group": "original",
+        "question": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+        "gold": "prototype",
+        "coverage": 0.8,
+        "score": 0.8336245051557346,
+        "citation": "prototype"
+      },
+      {
+        "group": "original",
+        "question": "Urekebishaji hubadilisha vipengele vipi?",
+        "gold": "calibration",
+        "coverage": 0.6666666666666666,
+        "score": 0.8288061513790327,
+        "citation": "calibration"
+      },
+      {
+        "group": "original",
+        "question": "Kwa nini kutumia takwimu rejea za vipengele?",
+        "gold": "calibration",
+        "coverage": 0.25,
+        "score": 0.3568733064635269,
+        "citation": null
+      },
+      {
+        "group": "original",
+        "question": "Data mpya hupima tatizo gani la kukariri?",
+        "gold": "overfit",
+        "coverage": 0.4,
+        "score": 0.7189849725386053,
+        "citation": "overfit"
+      },
+      {
+        "group": "original",
+        "question": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+        "gold": "overfit",
+        "coverage": 0.0,
+        "score": 0.0,
+        "citation": null
+      },
+      {
+        "group": "original",
+        "question": "Kwa nini kutenganisha sampuli hasi?",
+        "gold": "contrastive",
+        "coverage": 0.6666666666666666,
+        "score": 0.6956303470592794,
+        "citation": "contrastive"
+      },
+      {
+        "group": "original",
+        "question": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+        "gold": "contrastive",
+        "coverage": 0.6,
+        "score": 0.773264046771929,
+        "citation": "contrastive"
+      },
+      {
+        "group": "original",
+        "question": "Bei ya simu hii ni kiasi gani?",
+        "gold": null,
+        "coverage": 0.0,
+        "score": 0.0,
+        "citation": null
+      },
+      {
+        "group": "original",
+        "question": "Dawa gani hutibu maumivu?",
+        "gold": null,
+        "coverage": 0.0,
+        "score": 0.0,
+        "citation": null
+      },
+      {
+        "group": "definition",
+        "question": "RAG ni nini?",
+        "gold": "rag",
+        "coverage": 1.0,
+        "score": 0.730376430714364,
+        "citation": "rag"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya RAG inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.730376430714364,
+        "citation": "rag"
+      },
+      {
+        "group": "new_in",
+        "question": "RAG hutafuta nini kabla ya kutoa jibu?",
+        "gold": "rag",
+        "coverage": 0.8,
+        "score": 0.9317932868277313,
+        "citation": "rag"
+      },
+      {
+        "group": "new_out",
+        "question": "Nani alianzisha RAG?",
+        "gold": null,
+        "coverage": 0.3333333333333333,
+        "score": 0.730376430714364,
+        "citation": "rag"
+      },
+      {
+        "group": "definition",
+        "question": "Knowledge graph ni nini?",
+        "gold": "kg",
+        "coverage": 1.0,
+        "score": 0.3882385481543322,
+        "citation": null
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya Knowledge graph inaanza lini?",
+        "gold": null,
+        "coverage": 0.4,
+        "score": 0.3882385481543322,
+        "citation": null
+      },
+      {
+        "group": "new_in",
+        "question": "Entiti na mahusiano katika Knowledge graph huwakilishwa kwa namna gani?",
+        "gold": "kg",
+        "coverage": 0.6666666666666666,
+        "score": 0.7325384975109271,
+        "citation": "kg"
+      },
+      {
+        "group": "new_out",
+        "question": "Knowledge graph hii ina entiti ngapi?",
+        "gold": null,
+        "coverage": 0.6,
+        "score": 0.5155157942639118,
+        "citation": "kg"
+      },
+      {
+        "group": "definition",
+        "question": "BFS ni nini?",
+        "gold": "bfs",
+        "coverage": 1.0,
+        "score": 0.6237769849190213,
+        "citation": "bfs"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya BFS inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.6237769849190213,
+        "citation": "bfs"
+      },
+      {
+        "group": "new_in",
+        "question": "BFS hutumia foleni ya aina ipi?",
+        "gold": "bfs",
+        "coverage": 0.6,
+        "score": 0.9766952516218843,
+        "citation": "bfs"
+      },
+      {
+        "group": "new_out",
+        "question": "BFS huchukua muda gani kwenye kompyuta yangu?",
+        "gold": null,
+        "coverage": 0.16666666666666666,
+        "score": 0.6237769849190213,
+        "citation": "bfs"
+      },
+      {
+        "group": "definition",
+        "question": "A star ni nini?",
+        "gold": "astar",
+        "coverage": 1.0,
+        "score": 0.8053855675218404,
+        "citation": "astar"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya A star inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.8053855675218404,
+        "citation": "astar"
+      },
+      {
+        "group": "new_in",
+        "question": "Katika A star, g na h huunganishwaje?",
+        "gold": "astar",
+        "coverage": 0.75,
+        "score": 0.7432483504346782,
+        "citation": "astar"
+      },
+      {
+        "group": "new_out",
+        "question": "A star ilichapishwa mwaka gani?",
+        "gold": null,
+        "coverage": 0.3333333333333333,
+        "score": 0.8053855675218404,
+        "citation": "astar"
+      },
+      {
+        "group": "definition",
+        "question": "MCTS ni nini?",
+        "gold": "mcts",
+        "coverage": 1.0,
+        "score": 0.7776486258462013,
+        "citation": "mcts"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya MCTS inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.7776486258462013,
+        "citation": "mcts"
+      },
+      {
+        "group": "new_in",
+        "question": "MCTS hurudia hatua zipi?",
+        "gold": "mcts",
+        "coverage": 0.5,
+        "score": 0.5297556235329556,
+        "citation": "mcts"
+      },
+      {
+        "group": "new_out",
+        "question": "Uigaji wa MCTS unahitaji kumbukumbu kiasi gani?",
+        "gold": null,
+        "coverage": 0.5,
+        "score": 0.85309235756227,
+        "citation": "mcts"
+      },
+      {
+        "group": "definition",
+        "question": "Genetic algorithm ni nini?",
+        "gold": "ga",
+        "coverage": 1.0,
+        "score": 0.6972330839840195,
+        "citation": "ga"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya Genetic algorithm inaanza lini?",
+        "gold": null,
+        "coverage": 0.4,
+        "score": 0.6972330839840195,
+        "citation": "ga"
+      },
+      {
+        "group": "new_in",
+        "question": "Genetic algorithm hutumia hatua zipi kubadili suluhisho?",
+        "gold": "ga",
+        "coverage": 0.5714285714285714,
+        "score": 0.8166735956659763,
+        "citation": "ga"
+      },
+      {
+        "group": "new_out",
+        "question": "Genetic algorithm katika jaribio hili ilitumia watu wangapi katika kila kizazi?",
+        "gold": null,
+        "coverage": 0.2222222222222222,
+        "score": 0.6972330839840195,
+        "citation": "ga"
+      },
+      {
+        "group": "definition",
+        "question": "CNN ni nini?",
+        "gold": "cnn",
+        "coverage": 1.0,
+        "score": 0.38317062106574185,
+        "citation": null
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya CNN inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.38317062106574185,
+        "citation": null
+      },
+      {
+        "group": "new_in",
+        "question": "CNN hutoa vipengele vya picha kwa kutumia nini?",
+        "gold": "cnn",
+        "coverage": 0.8333333333333334,
+        "score": 0.9473181331198852,
+        "citation": "cnn"
+      },
+      {
+        "group": "new_out",
+        "question": "CNN hii ilifunzwa kwa picha ngapi?",
+        "gold": null,
+        "coverage": 0.5,
+        "score": 0.5758568739489427,
+        "citation": "cnn"
+      },
+      {
+        "group": "definition",
+        "question": "MAML ni nini?",
+        "gold": "maml",
+        "coverage": 1.0,
+        "score": 0.8306325513313548,
+        "citation": "maml"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya MAML inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.8306325513313548,
+        "citation": "maml"
+      },
+      {
+        "group": "new_in",
+        "question": "MAML hujifunza nini ili kuzoea kazi mpya?",
+        "gold": "maml",
+        "coverage": 0.5,
+        "score": 0.8248691964071133,
+        "citation": "maml"
+      },
+      {
+        "group": "new_out",
+        "question": "MAML ilitumia kiwango gani cha kujifunza katika jaribio hili?",
+        "gold": null,
+        "coverage": 0.16666666666666666,
+        "score": 0.8306325513313548,
+        "citation": "maml"
+      },
+      {
+        "group": "definition",
+        "question": "Prototype ni nini?",
+        "gold": "prototype",
+        "coverage": 1.0,
+        "score": 0.57209104676775,
+        "citation": "prototype"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya Prototype inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.57209104676775,
+        "citation": "prototype"
+      },
+      {
+        "group": "new_in",
+        "question": "Prototype ya darasa hupatikanaje kutoka kwa sampuli zenye lebo?",
+        "gold": "prototype",
+        "coverage": 0.42857142857142855,
+        "score": 0.6606173523606222,
+        "citation": "prototype"
+      },
+      {
+        "group": "new_out",
+        "question": "Prototype ya darasa hili ina vipengele vingapi?",
+        "gold": null,
+        "coverage": 0.5,
+        "score": 0.7769452907086066,
+        "citation": "prototype"
+      },
+      {
+        "group": "definition",
+        "question": "Calibration ni nini?",
+        "gold": "calibration",
+        "coverage": 1.0,
+        "score": 0.6419154974051031,
+        "citation": "calibration"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya Calibration inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.6419154974051031,
+        "citation": "calibration"
+      },
+      {
+        "group": "new_in",
+        "question": "Calibration hutumia takwimu zipi za rejea?",
+        "gold": "calibration",
+        "coverage": 0.4,
+        "score": 0.6263139377965252,
+        "citation": "calibration"
+      },
+      {
+        "group": "new_out",
+        "question": "Calibration iliongeza usahihi kwa asilimia ngapi?",
+        "gold": null,
+        "coverage": 0.2,
+        "score": 0.6419154974051031,
+        "citation": "calibration"
+      },
+      {
+        "group": "definition",
+        "question": "Overfitting ni nini?",
+        "gold": "overfit",
+        "coverage": 1.0,
+        "score": 0.4205403300786934,
+        "citation": "calibration"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya Overfitting inaanza lini?",
+        "gold": null,
+        "coverage": 0.25,
+        "score": 0.4205403300786934,
+        "citation": "calibration"
+      },
+      {
+        "group": "new_in",
+        "question": "Overfitting huathirije matokeo ya modeli kwa data mpya?",
+        "gold": "overfit",
+        "coverage": 0.6666666666666666,
+        "score": 0.8079250806025724,
+        "citation": "overfit"
+      },
+      {
+        "group": "new_out",
+        "question": "Overfitting ilianza baada ya raundi ngapi za mafunzo?",
+        "gold": null,
+        "coverage": 0.16666666666666666,
+        "score": 0.4205403300786934,
+        "citation": "calibration"
+      },
+      {
+        "group": "definition",
+        "question": "Contrastive learning ni nini?",
+        "gold": "contrastive",
+        "coverage": 1.0,
+        "score": 0.5139453374784582,
+        "citation": "contrastive"
+      },
+      {
+        "group": "schedule",
+        "question": "Kozi ya Contrastive learning inaanza lini?",
+        "gold": null,
+        "coverage": 0.4,
+        "score": 0.5139453374784582,
+        "citation": "contrastive"
+      },
+      {
+        "group": "new_in",
+        "question": "Contrastive learning hutenganisha sampuli zipi?",
+        "gold": "contrastive",
+        "coverage": 0.6,
+        "score": 0.7316926884768183,
+        "citation": "contrastive"
+      },
+      {
+        "group": "new_out",
+        "question": "Ni sampuli hasi ngapi zilizotumiwa katika jaribio la Contrastive learning?",
+        "gold": null,
+        "coverage": 0.5714285714285714,
+        "score": 0.7927497416506478,
+        "citation": "contrastive"
+      }
+    ],
+    "sweep": {
+      "0": {
+        "original": [
+          21,
+          2,
+          1,
+          2
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          2,
+          10,
+          0
+        ],
+        "new_in": [
+          12,
+          0,
+          0,
+          0
+        ],
+        "new_out": [
+          0,
+          0,
+          12,
+          0
+        ]
+      },
+      "0.25": {
+        "original": [
+          21,
+          2,
+          1,
+          2
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          2,
+          10,
+          0
+        ],
+        "new_in": [
+          12,
+          0,
+          0,
+          0
+        ],
+        "new_out": [
+          0,
+          5,
+          7,
+          0
+        ]
+      },
+      "0.3": {
+        "original": [
+          20,
+          2,
+          1,
+          3
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          10,
+          2,
+          0
+        ],
+        "new_in": [
+          12,
+          0,
+          0,
+          0
+        ],
+        "new_out": [
+          0,
+          5,
+          7,
+          0
+        ]
+      },
+      "0.4": {
+        "original": [
+          20,
+          2,
+          1,
+          3
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          10,
+          2,
+          0
+        ],
+        "new_in": [
+          12,
+          0,
+          0,
+          0
+        ],
+        "new_out": [
+          0,
+          7,
+          5,
+          0
+        ]
+      },
+      "0.45": {
+        "original": [
+          18,
+          2,
+          0,
+          6
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "new_in": [
+          10,
+          0,
+          0,
+          2
+        ],
+        "new_out": [
+          0,
+          7,
+          5,
+          0
+        ]
+      },
+      "0.5": {
+        "original": [
+          18,
+          2,
+          0,
+          6
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "new_in": [
+          10,
+          0,
+          0,
+          2
+        ],
+        "new_out": [
+          0,
+          7,
+          5,
+          0
+        ]
+      },
+      "0.55": {
+        "original": [
+          16,
+          2,
+          0,
+          8
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "new_in": [
+          8,
+          0,
+          0,
+          4
+        ],
+        "new_out": [
+          0,
+          10,
+          2,
+          0
+        ]
+      },
+      "0.6": {
+        "original": [
+          16,
+          2,
+          0,
+          8
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "new_in": [
+          7,
+          0,
+          0,
+          5
+        ],
+        "new_out": [
+          0,
+          11,
+          1,
+          0
+        ]
+      },
+      "0.7": {
+        "original": [
+          9,
+          2,
+          0,
+          15
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "new_in": [
+          3,
+          0,
+          0,
+          9
+        ],
+        "new_out": [
+          0,
+          12,
+          0,
+          0
+        ]
+      },
+      "0.8": {
+        "original": [
+          9,
+          2,
+          0,
+          15
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "new_in": [
+          2,
+          0,
+          0,
+          10
+        ],
+        "new_out": [
+          0,
+          12,
+          0,
+          0
+        ]
+      },
+      "1": {
+        "original": [
+          6,
+          2,
+          0,
+          18
+        ],
+        "definition": [
+          9,
+          0,
+          1,
+          2
+        ],
+        "schedule": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "new_in": [
+          0,
+          0,
+          0,
+          12
+        ],
+        "new_out": [
+          0,
+          12,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "retrieval": {
+    "validation": {
+      "0.2": [
+        10,
+        2,
+        0,
+        2
+      ],
+      "0.3": [
+        10,
+        2,
+        0,
+        2
+      ],
+      "0.4": [
+        10,
+        2,
+        0,
+        2
+      ],
+      "0.5": [
+        7,
+        2,
+        0,
+        5
+      ],
+      "0.6": [
+        5,
+        2,
+        0,
+        7
+      ],
+      "0.7": [
+        3,
+        2,
+        0,
+        9
+      ]
+    },
+    "test": {
+      "0.2": [
+        21,
+        2,
+        2,
+        1
+      ],
+      "0.3": [
+        21,
+        2,
+        2,
+        1
+      ],
+      "0.4": [
+        21,
+        2,
+        1,
+        2
+      ],
+      "0.5": [
+        20,
+        2,
+        1,
+        3
+      ],
+      "0.6": [
+        16,
+        2,
+        1,
+        7
+      ],
+      "0.7": [
+        14,
+        2,
+        0,
+        10
+      ]
+    },
+    "penalty_0": {
+      "counts": [
+        21,
+        2,
+        1,
+        2
+      ],
+      "averages": [
+        24,
+        4,
+        41
+      ]
+    },
+    "penalty_0.1": {
+      "counts": [
+        21,
+        2,
+        1,
+        2
+      ],
+      "averages": [
+        24,
+        4,
+        41
+      ]
+    },
+    "penalty_0.2": {
+      "counts": [
+        21,
+        2,
+        1,
+        2
+      ],
+      "averages": [
+        24,
+        4,
+        41
+      ]
+    },
+    "penalty_0.3": {
+      "counts": [
+        21,
+        2,
+        1,
+        2
+      ],
+      "averages": [
+        24,
+        4,
+        41
+      ]
+    },
+    "penalty_0.4": {
+      "counts": [
+        21,
+        2,
+        1,
+        2
+      ],
+      "averages": [
+        24,
+        4,
+        41
+      ]
+    }
+  },
+  "heldout": [
+    {
+      "id": "rag",
+      "reference": "RAG retrieves external documents before generating an answer.",
+      "paraphrase": "Before producing a response, RAG looks up external documents.",
+      "flags": [
+        [
+          "大量词语超出训练词表"
+        ],
+        [
+          "大量词语超出训练词表"
+        ]
+      ]
+    },
+    {
+      "id": "kg",
+      "reference": "A knowledge graph represents entities and relationships as triples.",
+      "paraphrase": "A knowledge graph stores relationships between entities in triples.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "bfs",
+      "reference": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+      "paraphrase": "BFS visits nodes by depth and uses a first-in first-out queue.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "astar",
+      "reference": "A star ranks nodes by f equals g plus h.",
+      "paraphrase": "The A star priority of a node is the sum of g and h.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "mcts",
+      "reference": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+      "paraphrase": "MCTS cycles through selection, expansion, simulation and backup.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "ga",
+      "reference": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+      "paraphrase": "Selection, crossover and mutation produce new candidate solutions in a genetic algorithm.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "cnn",
+      "reference": "A convolutional neural network extracts local image features using convolution filters.",
+      "paraphrase": "A CNN uses convolution filters to find local features in an image.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "maml",
+      "reference": "MAML learns an initialization that can adapt using a few gradient steps.",
+      "paraphrase": "MAML finds initial parameters that adapt with few gradient updates.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "prototype",
+      "reference": "A class prototype is the mean feature vector of its labeled support examples.",
+      "paraphrase": "A class prototype averages the feature vectors of the labeled support samples.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "calibration",
+      "reference": "Feature calibration adjusts feature statistics using reference means and variances.",
+      "paraphrase": "Feature calibration modifies feature statistics using reference averages and variances.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "overfit",
+      "reference": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+      "paraphrase": "With overfitting, a model fits the training examples but performs poorly on new data.",
+      "flags": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "contrastive",
+      "reference": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+      "paraphrase": "Contrastive learning brings positive pairs closer and separates negative pairs.",
+      "flags": [
+        [],
+        []
+      ]
+    }
+  ],
+  "audit_sensitivity": [
+    {
+      "parameters": [
+        0.25,
+        0.65,
+        0.12
+      ],
+      "flags": {
+        "two": 132,
+        "joined": 33,
+        "clean": 0,
+        "paraphrase": 0,
+        "replacement": 0
+      }
+    },
+    {
+      "parameters": [
+        0.15,
+        0.65,
+        0.12
+      ],
+      "flags": {
+        "two": 132,
+        "joined": 33,
+        "clean": 0,
+        "paraphrase": 0,
+        "replacement": 0
+      }
+    },
+    {
+      "parameters": [
+        0.35,
+        0.65,
+        0.12
+      ],
+      "flags": {
+        "two": 132,
+        "joined": 33,
+        "clean": 0,
+        "paraphrase": 2,
+        "replacement": 0
+      }
+    },
+    {
+      "parameters": [
+        0.25,
+        0.55,
+        0.12
+      ],
+      "flags": {
+        "two": 132,
+        "joined": 33,
+        "clean": 0,
+        "paraphrase": 0,
+        "replacement": 0
+      }
+    },
+    {
+      "parameters": [
+        0.25,
+        0.75,
+        0.12
+      ],
+      "flags": {
+        "two": 132,
+        "joined": 22,
+        "clean": 0,
+        "paraphrase": 0,
+        "replacement": 0
+      }
+    },
+    {
+      "parameters": [
+        0.25,
+        0.65,
+        0.06
+      ],
+      "flags": {
+        "two": 132,
+        "joined": 49,
+        "clean": 0,
+        "paraphrase": 0,
+        "replacement": 0
+      }
+    },
+    {
+      "parameters": [
+        0.25,
+        0.65,
+        0.18
+      ],
+      "flags": {
+        "two": 132,
+        "joined": 20,
+        "clean": 0,
+        "paraphrase": 0,
+        "replacement": 0
+      }
+    }
+  ]
+}
